@@ -8,10 +8,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://women-in-ai-research.github.io"),
   title: "WiAIR Podcast — AI Research Through Women's Eyes",
   description:
-    "Women in AI Research (WiAIR): in-depth interviews with female AI researchers from around the globe about their latest research. By researchers, for researchers.",
+    "Women in AI Research (WiAIR): Leading women researchers explain their latest AI papers: what they found, how they found it, and what it really means. Made by researchers, for researchers.",
   openGraph: {
     title: "WiAIR Podcast — AI Research Through Women's Eyes",
-    description: "Celebrating the remarkable contributions of female AI researchers from around the globe",
+    description: "The reasoning behind the research, from the researchers who did it",
     url: "https://women-in-ai-research.github.io/",
     siteName: "Women in AI Research",
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "WiAIR Podcast — AI Research Through Women's Eyes",
-    description: "Celebrating the remarkable contributions of female AI researchers from around the globe",
+    description: "The reasoning behind the research, from the researchers who did it",
     images: ["https://women-in-ai-research.github.io/images/logo.png"],
     creator: "@WiAIR_podcast",
   },
