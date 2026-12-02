@@ -58,6 +58,7 @@
     "name": "AI Safety & Alignment",
     "intro": "What does it take for AI systems to behave as intended, even under pressure? These episodes cover jailbreaks and misuse, sycophancy and alignment failures, and the research on controlling model behaviour in the real world.",
     "videoIds": [
+      "N--9cQIdiq0",
       "PWPbhfVB0LU",
       "3QXHr743kwk",
       "OZQqBWFUxQs",
@@ -76,8 +77,8 @@
       "JtlAMnZQVmU"
     ],
     "related": [
-      "bias-fairness-culture",
       "interpretability-explainability",
+      "bias-fairness-culture",
       "evaluation-benchmarks"
     ]
   },
@@ -109,6 +110,7 @@
     "name": "Hallucinations & Trustworthiness",
     "intro": "Models can sound confident and still be wrong. These episodes explore why language models hallucinate, how to measure factuality and faithfulness, and when we can trust a model's answers and explanations.",
     "videoIds": [
+      "N--9cQIdiq0",
       "gzQiDCG_j7A",
       "xYb6uokKKOo",
       "QPp0cJNBbL8",
@@ -121,8 +123,8 @@
     ],
     "related": [
       "reasoning-generalization",
-      "evaluation-benchmarks",
-      "interpretability-explainability"
+      "interpretability-explainability",
+      "evaluation-benchmarks"
     ]
   },
   {
@@ -130,6 +132,7 @@
     "name": "Interpretability & Explainability",
     "intro": "What is happening inside a model, and can it explain its own decisions? These conversations cover explainable AI, the faithfulness of model explanations, and methods for uncovering the root causes of model behaviour.",
     "videoIds": [
+      "N--9cQIdiq0",
       "Lsq3UzM8wIg",
       "xYb6uokKKOo",
       "IalFROkCH0c",
