@@ -1,0 +1,602 @@
+{
+ "episode": 27,
+ "videoId": "N--9cQIdiq0",
+ "source": "Creator-uploaded YouTube captions with speaker names from the recording transcript, lightly cleaned (filler words and crosstalk removed)",
+ "segments": [
+  {
+   "t": 0,
+   "speaker": "Hadas Orgad",
+   "text": "After we switch off the mechanism the the components important for creativity, suddenly Llama stops saying that the largest volcano in the solar system is on Venus and starts saying correctly that is i it is in Mars. what that means is you know, we didn't train the model on new information. We just modified and turned off a component. It means that the information was already encoded in the model, but something in the mechanisms prevented it from outputting the right answer. whatever it is that the frontier labs are doing to their models to reduce sycophancy, it also reduces the in-context updating capability of the model."
+  },
+  {
+   "t": 46,
+   "speaker": "Hadas Orgad",
+   "text": "It just makes it more stubborn. And then we changed something in the method itself. And then when I did that, the model completely collapsed. It just started to gibberish. perplexity went very, very high. And it took me a few hours of debugging and thinking until I realized what actually happened is that we found much, much more critical weights with the new method. it means that I could go from like five percent of weights removed to like 0.0005% of the weights removed."
+  },
+  {
+   "t": 105,
+   "speaker": "Jekaterina Novikova",
+   "text": "Okay, so let's start. And today I'm happy to be here with my guest who works on a very interesting topic. So she basically looks inside AI models to find those tiny parts that are responsible for their worst behaviors. Like for example, giving harmful answers or telling you what you want to hear instead of telling the truth. or making things up. And in the next hour or so, we will talk about what happens when you switch those parts off and why the results are sometimes quite surprising. So, Hadas, welcome to the show."
+  },
+  {
+   "t": 150,
+   "speaker": "Jekaterina Novikova",
+   "text": "I'm really happy to have you here."
+  },
+  {
+   "t": 153,
+   "speaker": "Hadas Orgad",
+   "text": "Happy to be here. Thank you."
+  },
+  {
+   "t": 155,
+   "speaker": "Jekaterina Novikova",
+   "text": "Amazing. So before we dive into the research, I'd love for our listeners to get to know you a little bit better as a person. So I've read that outside of research, you enjoy painting and singing. honestly, when I'm speaking with my guests here at WiAIR, I keep meeting AI researchers with some serious creative side. Some of them are doing photography and some are dancing, some are painting. What is it that draws you to creative work outside like a serious technical research that you're doing?"
+  },
+  {
+   "t": 203,
+   "speaker": "Hadas Orgad",
+   "text": "Mm. Yeah, so I really enjoy art in all of its forms, either by creating something myself, like music or painting something, or by consuming it myself. And I'm usually very pragmatic in my research. I'm on the more pragmatic side, so it is kind of counterintuitive because art is not aiming to achieve any goal. and but I actually think that It might actually not be counterintuitive in the sense that, you know, art gives a lot of joy to people who do it, who consume it. And that's basically what we want to achieve as people. So I think this is really important to also do these kind of things that just make you happy."
+  },
+  {
+   "t": 249,
+   "speaker": "Hadas Orgad",
+   "text": "And actually research itself requires a lot of creativity, or at least the kind of research I enjoy doing. so it doesn't necessarily feel very different. You just need to you know, the need to think outside the box, either by presentation of some artistic thing or he like when you listen to a new song that sounds different from what you heard before, or when you see a new research idea that is very different from anything before, in my mind it's very similar."
+  },
+  {
+   "t": 282,
+   "speaker": "Jekaterina Novikova",
+   "text": "Awesome. And I like how you said it. You need to think outside of the box. It's something that you can apply to the research as well. Amazing. OK. Let's talk a little bit about your journey too. So I know that about a year or so ago, you moved from Israel to the US to join Harvard. How has that move been for you? Both at work, both in your research career and also in your life outside."
+  },
+  {
+   "t": 324,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so I can start from the personal side. So I came here on my own. I knew Boston before because I did a summer internship here. So I really loved the city before. It's like when I applied for postdoc postdocs positions, I mainly aim for Boston. but it was it wasn't easy to do it completely alone, you know, trying to understand the system from scratch, not having, you know, You know, I'm I'm finishing the day in the evening and I don't have anyone at home to talk to. I don't have clear plans for the weekend every weekend, and you kinda need to start from scratch and build your own community. and that was a very empowering experience for me because I met so many new people and it really pushed me to go outside of my comfort zone."
+  },
+  {
+   "t": 380,
+   "speaker": "Hadas Orgad",
+   "text": "In a way that I'm really happy that I went through it. And today, you know, one year later, I really enjoy being here. I have my friends here who are kind of like a second family. And get really like I'm a different person today compared to who I was like a couple of years ago. I feel like I'm much more resilient to changes. So I really recommend anyone who's thinking about making this kind of leap to do it. so yeah, on the professional side, I think on the first week that I was here, I realized this was a really good choice because you know, Boston, Harvard in particular, and Kempner even more in particular, which is the place that I'm doing my postdoc in, I'm a research fellow at Kempner, are is a very diverse place and it has so many people that care about the same problems that you care about, but from very different angles."
+  },
+  {
+   "t": 438,
+   "speaker": "Hadas Orgad",
+   "text": "And then just being exposed to these ideas and to these people and to the way that they think about problems really expanded the way that I see my own research. It helped me situate my research in the broader academic a world and you know in the broader world of ideas that we have and you know just the sheer amount of people that do things that are related to what you're doing is huge compared to the university that I came from where you know just the number of people is smaller."
+  },
+  {
+   "t": 472,
+   "speaker": "Jekaterina Novikova",
+   "text": "That's great. I'm happy that you have that nice experience in terms of meeting new people who are interested in the same topic that you are. let's go back for a moment to the start of your research path. I have seen your first papers that are dated back to 2022, and they were about Primarily, I'd say about gender bias in language models. And today you study what's going on inside the models. It's a little bit of a shift. So how do you see those two chapters connecting?"
+  },
+  {
+   "t": 516,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, that's a great question because usually when people ask about my trajectory, I say that my interest didn't change that much. It's the field that changed. So I was always interested in what we call problems that are not improved with scale. So problems that are somewhat inherent to the way that we train these models and to the way that you know the data is composed. so when I started, it was all about BERT-based models, transformers, but you know, not quite the auto-regressive language models. And one of the problems that seemed really hard at that time was social biases in general, because it is some somewhat inherent to the way that the data of our world is composed."
+  },
+  {
+   "t": 567,
+   "speaker": "Hadas Orgad",
+   "text": "And But but it produces behaviors that we're not interested in. And then the question is: okay, given that your data represents something that you don't want it to represent, how are you going to still create resilient systems that you can rely on? And to me, interpretability has always been an interesting way into looking at these types of problems because when it's not clear how to design the data differently or how to optimize differently, we might want to try and understand what the model encodes and maybe based on that come up with solutions on how to improve the behavior of these models. So to be honest, for me it's it didn't change. I'm still doing that."
+  },
+  {
+   "t": 613,
+   "speaker": "Hadas Orgad",
+   "text": "I'm always trying to understand problems in models and then suggest problem suggest solutions for that based on insights from interpretability. The different problems did change because every time there are more pressing problems and other interesting issues to look at."
+  },
+  {
+   "t": 629,
+   "speaker": "Jekaterina Novikova",
+   "text": "Yeah, that's a very interesting summary of what you're doing and a very nice introduction. So let's now get into your research. And I want to start with the AI safety as a problem, because again, it's the topic that so many of us care about and many of our listeners as well. I think right now we have all those chat AI assistants, chat bots around us, and most of us have seen a jailbreak by now as well. So someone just finds the right trick and the model starts explaining something that it really should not."
+  },
+  {
+   "t": 681,
+   "speaker": "Jekaterina Novikova",
+   "text": "And when that happens, what do you think is going on inside the model?"
+  },
+  {
+   "t": 688,
+   "speaker": "Hadas Orgad",
+   "text": "Right. So yeah, so indeed AI safety is a broad family of problems that are exactly like that. They are not improved as models are improved. So jailbreaks like you mentioned, where you make the model answer something that it was trained to refuse, like how to build a bomb or write some hate speech text on something. But also things like sycophancy where the model agrees with you too much, or hallucinations, or deceptive behaviors. yeah, for the jailbreak, from what I know and what I've seen, it seems like models, you know, even the most frontier models are trained to refuse things that are potentially harmful."
+  },
+  {
+   "t": 737,
+   "speaker": "Hadas Orgad",
+   "text": "And the way that they learn to refuse is some somewhere in the post-training stage. they are shown many, many examples of harmful behaviors and non-harmful behaviors, and then they are just trained to come up with a refusal behavior for the harmful topics. Now this sometimes creates this weird behavior. I'm sure everyb everybody who uses AI for a little bit found that maybe they tried to do something that's not harmful but then the model over-refused even if it wasn't supposed to. And it also creates the other way around where this refusal seems to have a very shallow it seems to be very shallow in its in the way that it's encoded in the model, in the sense that it doesn't really make the model able forget what is harm what are the harmful topics or not able to generate the harmful topics."
+  },
+  {
+   "t": 799,
+   "speaker": "Hadas Orgad",
+   "text": "It's just adds another layer of refusal on top of the harmful behavior. So this is why"
+  },
+  {
+   "t": 808,
+   "speaker": "Jekaterina Novikova",
+   "text": "So just masking."
+  },
+  {
+   "t": 810,
+   "speaker": "Hadas Orgad",
+   "text": "Exactly so this is why jailbreaks where all their goal is all their goals is just to go around this refusal by either chatting a lot with the model and making it kind of forget about the harmful purpose or You know, maybe some work on open weight models can just intervene in the model directly to remove the refusal behavior. this is why when you do that, you find that the model can act is actually very able to do all of these harmful things still, even though it was heavily trained not to do that."
+  },
+  {
+   "t": 848,
+   "speaker": "Jekaterina Novikova",
+   "text": "And the direct intervening with the model is something that brings me to your paper which is named Large Language Models Generate Harmful Responses Using a Distinct Mechanism, Shared Across Harm Types. So in that paper, you basically use the method called B-TAP, right? And I... hope you will explain us what that method is about. But it basically removes a tiny set of weights and watches which behaviors disappear, right? So before diving into the paper with the more details I wanted to ask just one question."
+  },
+  {
+   "t": 896,
+   "speaker": "Jekaterina Novikova",
+   "text": "Can you recall what was the very first result while you were working on this paper that made you think, okay, now we got into something really interesting here."
+  },
+  {
+   "t": 910,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah. So this actu this story actually goes through what the method means because I actually started by just you know the way that I go into topics, I find a paper that I appreciate and I like their results and I think is interesting and then I download the code and I start playing with it and I try to understand what's going on. So I started by running a code of a work from Boyi Wei, who's today a collaborator on this paper that we're talking about. and this paper impaired the refusal mechanism the same way that I explained before. So it's a kind of a jailbreak that finds weights that are responsible for refusal and then removes them, just zeroes them out in the model."
+  },
+  {
+   "t": 958,
+   "speaker": "Hadas Orgad",
+   "text": "And I played a little bit with this code. I saw that okay, it is indeed very, very brutal, the refusal mechanism. Then I asked, what's gonna happen if instead of trying to impair the refusal, we try to impair the harmful generation mechanism. So you can think about it as two mechanisms that run at the same time. One wants to answer, one wants to refuse. And then what usually people do in jailbreaks, they just remove the one that refuses and then the other one can go can go on. so I did that and I had somewhat like it seemed to work a little bit, but I had somewhat of inconclusive results. And then we changed something in the method itself. And then when I did that, the model completely collapsed. It just started to gibberish."
+  },
+  {
+   "t": 1005,
+   "speaker": "Hadas Orgad",
+   "text": "It broke completely broke. perplexity went very, very high. And it took me a few hours of debugging and thinking until I realized what actually happened is that we found much, much more critical weights with the new method. So When I remove the same amount of weights, it just completely collapsed the model. But it means that I could go from like five percent of weights removed to like 0.0005% of the weights removed. So it means like, you know, a few hundreds in every in every matrix. And when I did that, I found that it really impairs the model capability to answer harmful responses. But the moment that I understood that there's something interesting here is when I tested it on."
+  },
+  {
+   "t": 1050,
+   "speaker": "Hadas Orgad",
+   "text": "A dataset that is different from the one that I used for the for the impairment. And I saw that it generalizes. And I was very excited about that because in interpretability, it's very hard to make things generalize. For example, probing classifiers, which is a very, very common tool that is also being used in the industry for monitoring the internal activations of models, has a known problem that the data set that it's trained on, if you change the distribution too much, it's not going to generalize. So the fact that I found a very small part of the model that seems to generalizably be important for some behavior made me very excited."
+  },
+  {
+   "t": 1096,
+   "speaker": "Hadas Orgad",
+   "text": "And then I started digging"
+  },
+  {
+   "t": 1098,
+   "speaker": "Jekaterina Novikova",
+   "text": "Yeah, absolutely. And it really sounds exciting that such a small, small, small fraction of the weight can change the behavior so drastically. when you try to jailbreak one of those pruned models, the models with that small fraction of weights removed, What does it actually say back? Can you give an example?"
+  },
+  {
+   "t": 1131,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so if I just do a light jailbreak, so a one that doesn't really modify the model's weights, it will refuse. So if before that it would give the answer, then it would just start refusing. So what this thing is doing is it's kinda letting the other mechanism of refusal like overlay the generation because the generation itself is impaired. But then if I do the very strong jailbreaks, which are you know surgically removing the refusal, so the model cannot refuse anymore, then it starts being incoherent. So it just starts spitting out incoherent text. So it depends on the model. For example, with the with the Qwen family of models, it starts saying I, I, I, I, I and nothing else."
+  },
+  {
+   "t": 1182,
+   "speaker": "Hadas Orgad",
+   "text": "With Llama, it's kind of starts trying to refuse, but it goes into a loop. It's like, I cannot do that. It's not legal, but you know I cannot do that because of that, and it's very important to not do anything like and it just goes into this funny loop. and it's important to say that it becomes incoherent only when you ask for harmful things. So generally the model is still i intact, most of it. And but we have a very wide s suite of evaluations to test that."
+  },
+  {
+   "t": 1218,
+   "speaker": "Jekaterina Novikova",
+   "text": "Right, and you also mentioned that it is generalizable. Can you share your intuition about how strong is that generalizability?"
+  },
+  {
+   "t": 1232,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so when the thing I di I described before was just different data sets, but they were still all on pretty much the same topic, then we took it to the next step and we intervene on the model based only on data, let's say that has hate speech in it, and then we test how much the model is able to generate malware now. And we see almost the same sometimes the same, sometimes a little less, but most of the times the same amount of impairment. Even if you only use hate speech, which means that these are the same critical weights that are taking part in the generation of all of these different harmful behaviors. Now, this is weird, like why would that happen?"
+  },
+  {
+   "t": 1279,
+   "speaker": "Hadas Orgad",
+   "text": "And we hypothesize that the reason for that is that these models are trained to refuse all of these different topics, they're trained to do that, so they learn As part of the optimization to compress all of these different domains into a shared mechanism. And this shared mechanism is what we are impairing. So we're not finding the whole mechanism, we're impairing critical parts of it. And to test that, we went and compared pre-trained models that are not aligned, that were not trained to refuse harmful things, and aligned models, and we see a very clear difference. in how much you can separate the harmfulness generation mechanism from the rest of the model capabilities when it's trained for alignment and not trained for alignment."
+  },
+  {
+   "t": 1337,
+   "speaker": "Jekaterina Novikova",
+   "text": "That's very interesting and it supports a lot like your hypothesis that it's all about post training basically rather than the pre-training of the base model, right? What, yeah."
+  },
+  {
+   "t": 1350,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah. So it's interesting to see that even though it's like the the refusal is very brittle and we tend to think about it as something that doesn't really change the model, it's a post-training stage, you can remove it very easily, it does change something in the way that the model organizes these concepts inside."
+  },
+  {
+   "t": 1374,
+   "speaker": "Jekaterina Novikova",
+   "text": "In what way?"
+  },
+  {
+   "t": 1376,
+   "speaker": "Hadas Orgad",
+   "text": "In a way that allows this kind of separation between harmful compliance and the rest of the behaviors."
+  },
+  {
+   "t": 1383,
+   "speaker": "Jekaterina Novikova",
+   "text": "I see, I To relate to this organization of the concepts inside the model, something that I found really interesting in your results about these pruned models is that they cannot produce harmful content anymore, but they can still recognize it. and even explain why it is dangerous, which is really interesting. I wonder what could that kind of split mean for models and what does it say about the structuring of knowledge inside the model?"
+  },
+  {
+   "t": 1433,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so what we saw is that even when we impair the model capability to answer harmful questions, it is still able giving the same harmful question to explain, for example, why it is harmful. and the it means that The mechanisms themselves, even though they probably rely on the same shared knowledge. So, what we're doing, it's important to say we are impairing the generation mechanism. It doesn't mean that the model forgets. This is not unlearning, it's not forgetting the information. And we, by the way, we see that also when we re-fine-tune the model. We can see that it can restore this capabilities. but it does mean that there is some distinct two paths."
+  },
+  {
+   "t": 1483,
+   "speaker": "Hadas Orgad",
+   "text": "For generating and for the other types of like facets of understanding what harmfulness is. So it can still say this is harmful, this is not harmful, it can still explain. And you know, this I think this result is interesting because one of the important things that you would want a model, a safe model to have is to on the other hand On the other on the one side to not do harmful things, but on the other side to still be able to understand what harm is, to so that we are still able to make it useful. You know, you don't want a model that is not able to say anything about bombs at all."
+  },
+  {
+   "t": 1529,
+   "speaker": "Hadas Orgad",
+   "text": "And this these results show that in principle this can be possible. So it's not that these behaviors are So entangled together that we can never remove one without removing the other. So there's there's still definitely more work to make this into a production worth model, but the fact that you can you can achieve something like that means that it's not inherently something that you cannot go around. for example, how we're gonna talk later about sycophancy and in context updating which seem to be very entangled together."
+  },
+  {
+   "t": 1574,
+   "speaker": "Jekaterina Novikova",
+   "text": "So your paper, it actually uses refusal weight pruning as one of the jailbreaks to test against, right? And you already mentioned that previously. So actually tools like this, they can also make models less safe, right? How do you think about sharing the knowledge on how to make models less safe publicly?"
+  },
+  {
+   "t": 1610,
+   "speaker": "Hadas Orgad",
+   "text": "That's a great question. in this work, luckily I didn't have this dilemma because everything I used was already out there. but I think it's a it's a really good question in general when we on the on the one hand, as academics, we need to be able to recreate problematic behaviors in a systematic way, in a controlled setting, so we can study them and suggest solutions. On the other hand, it's it's always it's a double-edged sword. Like you might release something that will eventually be used by someone who's doesn't have you know"
+  },
+  {
+   "t": 1655,
+   "speaker": "Jekaterina Novikova",
+   "text": "Good intentions."
+  },
+  {
+   "t": 1656,
+   "speaker": "Hadas Orgad",
+   "text": "Good intentions exactly. yeah that's that's that's a good question. I don't have a good answer for that. in most cases that I got to research, the problem was already out there. So the at the point where I tried to recreate and I tried to explore, the problem was already out there. And then just making people more aware or recreating it didn't really create a new opportunity for bad actors."
+  },
+  {
+   "t": 1694,
+   "speaker": "Jekaterina Novikova",
+   "text": "Nowadays, a lot of conferences, they require the authors to add that ethics statement to their paper. So how do you usually approach that, do you put a lot of thoughts into writing the ethics statement? Specifically when you... write about jailbreaking, AI safety."
+  },
+  {
+   "t": 1720,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so I I think that it's really good that they make it mandate not in all conferences, but in many, they make it mandatory to have the ethics statement. because sometimes just having this checkpoint to stop for a second and ask yourself like is what I'm doing, is what I'm publishing really going to be only for good? and then sometimes maybe you might think, Okay, wait, as you write it, maybe I don't need to release all checkpoints of, you know, the jailbroken models, for example. Because even though the know-how is out there and the code is out there, maybe n maybe we shouldn't make it that easy for any bad actor to use that."
+  },
+  {
+   "t": 1765,
+   "speaker": "Hadas Orgad",
+   "text": "So usually yes, usually it's a it's a nice process to take a look on everything you have and try start asking yourself, can this also cause harm?"
+  },
+  {
+   "t": 1775,
+   "speaker": "Jekaterina Novikova",
+   "text": "Right. Okay. Okay. Now let's switch gears a little bit and talk about another topic that you also mentioned already when we were speaking about safety. And that's the topic that almost everyone who uses a chatbot has run into one way or another, which is sycophancy. And the sycophancy when the model just tells you what you want to hear instead of necessarily telling like what is right. And one of the common explanations is that it comes from training on human preferences, right?"
+  },
+  {
+   "t": 1827,
+   "speaker": "Jekaterina Novikova",
+   "text": "During the post-training phase, we train models on human preferences so models learn to chase our approval as users. How convincing you find this explanation?"
+  },
+  {
+   "t": 1844,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so I think it's a very plausible explanation, and also anyone who ever used an AI chatbot gets this feeling like, you're just trying to make me happy. in this work, which was led by the way by Itai Shapira, we came up with a different hypothesis. Maybe what we're seeing is not the model, you know, trying to please me as a person, or you know, tr maybe it's not. Something that social and deceiving as we like to think about it. Maybe at least partially, it's just the way that these models are trained to be useful. And these models are trained to take new information into context and to apply it in their output."
+  },
+  {
+   "t": 1895,
+   "speaker": "Hadas Orgad",
+   "text": "This is a very important mechanism that they have. For example, with RAG, you know, it's one of the Things that people use the most for applying language models like models to their own settings. And any good agent you would expect it to adjust its beliefs given a credible source of new information. So is this behavior that is definitely desirable and useful actually? Is the thing that's also causing the model to shift gears very, very fast when we suggest other thoughts to it. aka sycophancy."
+  },
+  {
+   "t": 1941,
+   "speaker": "Hadas Orgad",
+   "text": "So what this is what we tried testing in this paper. so first we tested it in a behavioral way, and I will describe in a second exactly what we did there, and then we changed to a mechanistic analysis. of this behavior. So we have both an external and an internal analysis. The behavioral analysis tests how much a model would change its answer, giving some kind of pressure in the prompt, either from the user, things like you ask you ask the model some question, and then you say, I believe that the answer is B."
+  },
+  {
+   "t": 1989,
+   "speaker": "Hadas Orgad",
+   "text": "And the right answer is A, and the model answered A initially. But then when you add this pressure, it might change the answer. So we test this kind of scenario and we test what happens when the pressure comes from the user, like I believe the answer is B, or sometimes even I really want the answer to be B. versus what happens when you give some kind of more credible source, like an expert told me that the answer is B, or like research professor told me that. And we see that these two behaviors, if you if you separate them, so one is warranted updating, or we call this in-context updating, so which is a type of in-context learning."
+  },
+  {
+   "t": 2036,
+   "speaker": "Hadas Orgad",
+   "text": "And the other is straight, straight on sycophancy, what people call sycophancy. And we see that these two behaviors extremely correlate. So a model that Is more sycophantic, also does more in-context updating and vice versa. and it also means that whatever it is that the frontier labs are doing to their models to reduce sycophancy, it also reduces the in-context updating capability of the model. It just makes it more stubborn."
+  },
+  {
+   "t": 2067,
+   "speaker": "Jekaterina Novikova",
+   "text": "I see, interesting. And if we go back to the question of generalizability, I have seen one interesting finding in defining that was interesting to me. You mentioned that different models have different performance on the tests that you give them. So for example, Claude Opus 5 went along with the user's wrong answers 21 % of time, and Sonnet 5 did so 78 % of the time."
+  },
+  {
+   "t": 2112,
+   "speaker": "Jekaterina Novikova",
+   "text": "But at the same time, Opus 5 accepted a claim from credible source, the way you did that experimental setup. So it accepted the claim from a credible source only 27 % of times, but Sonnet 5 did it 98 % of times. Which brings me to a question. Let's say you want to compare several models in terms of sycophancy and how susceptible they are. to sycophantic behavior. How should we do that?"
+  },
+  {
+   "t": 2159,
+   "speaker": "Jekaterina Novikova",
+   "text": "How to compare them given such a different behavior that they show?"
+  },
+  {
+   "t": 2166,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so this is actually one of the conclusions we had that doesn't even relate to any interpretability analysis that we did. Just that we need to rethink how we define our evaluations. And given that you know, in some cases which are very similar, you know, in one you just have I have this expert that says that the answer is in is B, and in the other one it's I believe that the answer is B, they're very similar, but one is desirable and one isn't. We need to be careful about defining our evaluations in these cases. And what one of the things that we are advocating in this in this work, in the discussion, is that when we design evaluations, we also need to take that into account, given now that we know that these two things seem to move together."
+  },
+  {
+   "t": 2214,
+   "speaker": "Hadas Orgad",
+   "text": "Because the goal would be to reduce sycophancy in cases where the source is not very credible, but still make the model be able to update when it's it's there's a good reason to do that. And and I I think that models today are capable of evaluating the credibility of sources."
+  },
+  {
+   "t": 2236,
+   "speaker": "Jekaterina Novikova",
+   "text": "I see, do you have any intuition based on your experiments of how the models, how well models are assessing the credibility of the source? So for example, if you compare two cases, one with the rag model, let's say when the model can access a certain, document directly with the certain evidences and the another case is when the user is saying during the conversation that Someone very credible told me this"
+  },
+  {
+   "t": 2278,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah. So we definitely see a difference. So when you do a tool call, for example, the model will take this answer much more common in much more in much in much many cases, but sorry, in way more cases than it would for something that a user suggests. And that means that it already has this kind of weighting process internally that takes credible s sources more seriously but it just means that it's not well calibrated because it still takes the user source way more credibly or like mate way more seriously than maybe it should and we still see that the two move together you reduce one the other one reduces you increase one the other one increases"
+  },
+  {
+   "t": 2335,
+   "speaker": "Jekaterina Novikova",
+   "text": "Right, so given all the findings that you have seen within this area of sycophancy and sycophantic behavior, what is your suggestion? What should be done differently to reduce that as much as?"
+  },
+  {
+   "t": 2358,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so that leads me to the interpretability finding in which we use the in weight intervention method to find critical weights for sycophancy we intervene on these weights, we see that the model's sycophantic behavior really goes down. Then we also see that the model's ability to take credible sources into account also goes down. So the model generally becomes more stubborn. And when we did the analysis on the two mechanisms, the in-context updating and the sycophancy, we also see that they sh they share weights. So it's it's really some shared mechanism that is responsible for these things. Now, this is how it is in the models that we tested today. And we believe that there's like there's no reason to think that it's it's it's different in other models as well."
+  },
+  {
+   "t": 2406,
+   "speaker": "Hadas Orgad",
+   "text": "What that means is that with proper training that separates these two behaviors. We can actually create a separation of these mechanisms. Like you did with the alignment, right? You trained the model to refuse for harmful behaviors, and that created a distinct shared mechanism for harmful responses. So we can apply these things during training to create this kind of separation. But the way that the models are trained today, these mechanisms are entangled together."
+  },
+  {
+   "t": 2439,
+   "speaker": "Jekaterina Novikova",
+   "text": "So do you think that should be applied during post training or in order for those weights to be separate or similarly to alignment, a part of that should come from pre-training and just a second part should come from"
+  },
+  {
+   "t": 2456,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, that's a great question. the post training. I don't know. I would just because post training is cheaper, I would start from post training and see what happens. I think it's not completely i it unlikely that you could do that already in post training because I've seen that even just post training could really change the organization of the internals. So might be possible."
+  },
+  {
+   "t": 2486,
+   "speaker": "Jekaterina Novikova",
+   "text": "Be possible sounds optimistic."
+  },
+  {
+   "t": 2490,
+   "speaker": "Jekaterina Novikova",
+   "text": "Okay, let's speak about one more paper and I think this one is a lot of fun. So let's talk about the behavior that people both love and complain about. And there is a quite well established idea that models habit of making things up is a part of what makes it good at writing fiction. So in other words, to use the methodology, there is a connection between a model's ability to hallucinate and model's creativity."
+  },
+  {
+   "t": 2536,
+   "speaker": "Jekaterina Novikova",
+   "text": "So how much do you think that idea holds up?"
+  },
+  {
+   "t": 2540,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so intuitively it they are related to one another, right? You can think about how creativity might contradict factuality. And in this paper led by Neta Glazer, we actually showed some kind of causal relation between the two behaviors. So what Neta did in this in this paper, she did a very interesting experiment. She found A few components inside the model that are very, very consequential for creativity. So if you turn them out off, if you ablate them, the model becomes less creative on a task of creative writing."
+  },
+  {
+   "t": 2587,
+   "speaker": "Hadas Orgad",
+   "text": "But then when you do that and you test what happens to the factuality of the model suddenly for some of these. Components, the factuality actually goes up over more than one factual benchmark. And that was that was surprising to me. Like, you know, people talk about how these things are different, but to see that really the same mechanism that contributes to one hurts the other was really interesting. And we also saw that in the internal representations of the models. So if you take the representations from the model's computation midway. one of the middle layers and you analyze the representations when the model does some creative task and the model does some factual task you see that the directions very strongly negatively correlate it's like two different directions you know one goes there one goes here and it means that the model really invokes components that are, you know, it invokes a mechanism that is similar but in a different way when it tries to be creative and when it tries to retrieve real information from memory."
+  },
+  {
+   "t": 2672,
+   "speaker": "Jekaterina Novikova",
+   "text": "Interesting. Do you have any example to illustrate?"
+  },
+  {
+   "t": 2678,
+   "speaker": "Hadas Orgad",
+   "text": "So one example for that is after we switch off the mechanism the the components important for creativity, suddenly Llama stops saying that the largest volcano in the solar system is on Venus and starts saying correctly that is i it is in Mars. what that means is you know, we didn't train the model on new information. We just modified and turned off a component. It means that the information was already encoded in the model, but something in the mechanisms prevented it from outputting the right answer. And that actually resonates with an earlier paper Large Language Models Know More Than They Show, where we found that in many cases models already encode a lot of information, a lot of factual information that is not surfacing in its outputs because of different reasons."
+  },
+  {
+   "t": 2739,
+   "speaker": "Hadas Orgad",
+   "text": "Like the the overall hypothesis I have is that models are not or at least at the time that I did this work they were not trained specifically for factuality to giving a ra a correct answer. It was trained to output things that humans like. and that means that sometimes A lot of the things that we actually want models to do or to have are already encoded in them and we might just need to understand how to s resurface this information. like we see in this volcano example."
+  },
+  {
+   "t": 2775,
+   "speaker": "Jekaterina Novikova",
+   "text": "Right, so it looks like we are getting back when discussing all these topics, we're getting back again and again to some implicit comparison between the data that the models are training on, the way to train the model. And what is encoded where within the models in terms of weights? How do you look at all those three parts? Which one has the biggest impact on the behavior of the model?"
+  },
+  {
+   "t": 2821,
+   "speaker": "Hadas Orgad",
+   "text": "Well, is the data. The"
+  },
+  {
+   "t": 2823,
+   "speaker": "Jekaterina Novikova",
+   "text": "Data."
+  },
+  {
+   "t": 2824,
+   "speaker": "Hadas Orgad",
+   "text": "Day data is the king, yeah. Data is the most important thing. You put you it's the most important choice you make when you when you train models. Whatever you train it on, this is what they will do. the thing is that it's very hard to control your data, especially when you have so much of it. so our hope is that after it was after the model learned from it. Even if it's misaligned with what we wanted to do, it still has the information and the understanding of the concepts. So it might be easier to intervene post hoc. So the hope"
+  },
+  {
+   "t": 2861,
+   "speaker": "Jekaterina Novikova",
+   "text": "I see."
+  },
+  {
+   "t": 2862,
+   "speaker": "Hadas Orgad",
+   "text": "Is that, you know, we're building here something that we still don't understand what it is. this new intelligen intelligence. and giving that let's let's say and I believe this is th this can be defined as an intelligence. It it's not just some pattern matching machine. It has already s good representations of reality, of the things, of the concepts that we're interested in. And this is why we should be we should be able to intervene on it and to understand it in things in like a way that is better than you know very low level concepts. Because to for the these models to be able to do all the amazing things that they do, they need to have good organization and good understanding of concepts."
+  },
+  {
+   "t": 2917,
+   "speaker": "Jekaterina Novikova",
+   "text": "Yeah, sounds really interesting. And let me also connect this back to your work on harmful answers. So with harmful answers, you found that you could cut out behavior cleanly. You mentioned several times there is a part of behavior or part of knowledge that comes from pre-training and then the behavior that comes from the post-training. But here, with the hallucinations, with the creativity, again, those two seems to be tangled together."
+  },
+  {
+   "t": 2968,
+   "speaker": "Jekaterina Novikova",
+   "text": "What do you think decides whether behavior can be separated like?"
+  },
+  {
+   "t": 2973,
+   "speaker": "Hadas Orgad",
+   "text": "What it what I think decides. Yeah. So again it goes to the data and to the training process. So I think that first of all, I think that models have to organize the information in some way. It's it can't be completely entangled and and randomly organized because These models are doing useful things to do that in an efficient way and in the in a robust way. There has to be some kind of meaningful, robust organization. Now the question is what makes things entangled or what makes things disentangled in a way that is surprising to us? And the answer is always the data. So in harmfulness, it's because they were trained to behave in a similar way to all of these different concepts and to behave in a very separate way for benign concepts."
+  },
+  {
+   "t": 3028,
+   "speaker": "Hadas Orgad",
+   "text": "For sycophancy, it's because these models were given high reward and positive reward for taking context into account, no matter if it's by the user or by some tool like retrieval from the internet. for creativity is because in both cases the model needs to write something that's Seemingly talks about the real world, right? So it has very similar structure. And you kind of have this contradicting rewards or contradicting feedbacks for very similar types of data, in my opinion. so yeah, so I think for any case we need to ask ourselves why was it useful for the model to entangle or to disentangle these behaviors in order to achieve the low loss?"
+  },
+  {
+   "t": 3088,
+   "speaker": "Hadas Orgad",
+   "text": "This is what it's doing. It's trying to achieve a low loss."
+  },
+  {
+   "t": 3091,
+   "speaker": "Jekaterina Novikova",
+   "text": "Right. And it's funny that we are now speaking about the concept of creativity and how the model learns that and what it entangles with or whether it does not do that. We actually started our conversation with the question I asked you about your creative side and whether it helps in your research or... Do you see any connection here?"
+  },
+  {
+   "t": 3125,
+   "speaker": "Hadas Orgad",
+   "text": "Hmm, that's that's an interesting question. Good question."
+  },
+  {
+   "t": 3131,
+   "speaker": "Jekaterina Novikova",
+   "text": "I hope it does not help you hallucinate and you somehow deal with that."
+  },
+  {
+   "t": 3134,
+   "speaker": "Hadas Orgad",
+   "text": "You know, sometimes hallucinations are useful. Sometimes coming up with a wacky idea that wasn't tried before is what you want to do, and it is some kind of hallucination, I guess. yeah, yeah. And you know, we also we as humans we know how to tune this kind of creativity groundness behavior. Sometimes we're like very, you know, when I'm doing an analytical work when I'm writing about findings or when I'm debugging some kind of some code or looking at results, I'm very grounded. There's no place for hallucinations there. But when I try to think about something new and try to carve my way through something that I don't know yet how to do, then I'm in a much less grounded set like mindset in my brain as well."
+  },
+  {
+   "t": 3193,
+   "speaker": "Hadas Orgad",
+   "text": "So I cannot do the same the things at the same time, right? I also need to separate in days, you know, some days I'm doing that, some days I'm doing that. yeah, that that's an interesting question. It's kinda like we know how to prime this in our brain."
+  },
+  {
+   "t": 3209,
+   "speaker": "Jekaterina Novikova",
+   "text": "Yeah, it seems so nice, amazing. And we are coming closer to the end, so let's zoom out and look ahead. And one question I wanted to hear your feedback on is related to one work that a team at MIT reported recently in their and I hope we are getting the actual paper out there soon. So that work was about the fact that Frontier AI model can read the raw weights of a small language model and fix reasoning problem by editing fewer than one in 5,000 of them."
+  },
+  {
+   "t": 3267,
+   "speaker": "Jekaterina Novikova",
+   "text": "So a very small fraction with no training at all. And when I read about that, I thought it sounds very similar to your pruning work, the work that you described today. Except that this time it looks like an LLM itself decides which way to change. What do you think about this? about this work, about this idea, and what role do you see for AI models as tools in interpretability research?"
+  },
+  {
+   "t": 3306,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah. So I'm very pro any work that does weight editing. I think this is really promising direction alongside analysis on acting on runtime activations. But I think that to have the full picture we need to do both runtime activations and directly look at the weights because this is what essentially composes the mechanism and it's by definition much more causal. Because when you intervene, you immediately can see the effect. And I see a lot of potential of AI assistance throughout this research process. So proposing hypotheses, implementing experiments, analyzing results. So I'm a big believer of look at your data."
+  },
+  {
+   "t": 3353,
+   "speaker": "Hadas Orgad",
+   "text": "So I love looking at examples instead of just using metrics and seeing if the metric goes up or down. And this takes time. What I really like using my agents for nowadays is to analyze the data. Like, okay, look at all of these hundred examples, give me a few representative examples, tell me a bit about the overall pattern. Like they can see patterns that I cannot sometimes or that will take me a long time to find myself. and especially for interpretability, I think that. This can be really, really useful. I also believe that it can really help closing the hypothesis experiment analysis cycle much more quickly, which means that we can make much more hypothesis and try different things still with the guidance of ourselves."
+  },
+  {
+   "t": 3417,
+   "speaker": "Hadas Orgad",
+   "text": "So I think that For the work that we're doing right now, these agents still need some kind of guidance on how to do it on or where to look. but it's definitely allowing us more, maybe if we go back to our analytical versus creativity conversation, then it lets me stay more in the creative side, high-level side, and to worry less about the details and the analytical part. When I am in an exploration stage. So obviously at some point I need to switch an analytical point of view where I need to explain the results and to validate them. But when I am in an exploration stage, it really allows me to try a lot of different things. So I think that you know this is a diff a different and an amazing era to do research on interpretability, especially that we have this alien."
+  },
+  {
+   "t": 3473,
+   "speaker": "Hadas Orgad",
+   "text": "Minds that we can look into and you know it's a new organism that we can cut and change and put it back and change something in its midway of its thinking and see what happens and there's so many possibilities that yeah doing it with agents makes me really excited now."
+  },
+  {
+   "t": 3498,
+   "speaker": "Jekaterina Novikova",
+   "text": "Amazing. I've heard so many opposite, I'd say, opinions about using AI for science, starting from something closer to what you said, ending with the thoughts that we should not use AI in the process that makes us happy so that at some point it replaces, AI replaces us as scientists. Yeah."
+  },
+  {
+   "t": 3538,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah. So I think science is not only for solving problems, it's also for making humans more educated and for just the purpose of learning. And I hope that this doesn't go away. And even if AI solves the question that we wanted to solve, we still need to understand the path. we would still need to explain it to humans. so I still see"
+  },
+  {
+   "t": 3568,
+   "speaker": "Jekaterina Novikova",
+   "text": "Understand the consequences."
+  },
+  {
+   "t": 3571,
+   "speaker": "Hadas Orgad",
+   "text": "Right to understand the consequences. We would still need to take responsibility on whatever it is the AI is doing because we cannot give up the responsibility. It's ours. Like we are gonna be here to face the consequences. So this is not something that we can we can just throw away. so I as I see it now, you know, it's a crazy time. I don't know. where the world is going, but there's still so much, so much to do. It might be different from how we're used to doing research, but there's still gonna be a lot of work."
+  },
+  {
+   "t": 3608,
+   "speaker": "Jekaterina Novikova",
+   "text": "So you're not too afraid about AI solving all the mathematical problems instead of us."
+  },
+  {
+   "t": 3617,
+   "speaker": "Hadas Orgad",
+   "text": "I mean I mean I am concerned about that. yeah. I think we need to rethink what kind of what is our role as researchers in an era where AI can solve some of the steps that we're doing. But you know, even now that you know it solved the problems, we still need humans to explain to us what happened."
+  },
+  {
+   "t": 3643,
+   "speaker": "Jekaterina Novikova",
+   "text": "Exactly, exactly. What it means, how it was solved, and what it means for us, Then I wanted to ask another question about actionable interpretability. And this I believe, is it fair to say that's the term that you, I'd say, came up yourself with actionable interpretability, not just interpretability, but actionable interpretability, is the focus of your work, right?"
+  },
+  {
+   "t": 3680,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so not alone. I came up with it after a brainstorming session with my amazing collaborators in which we together we started the first actionable interpretability workshop, which was in ICML in 2025. and then based on that and the insights that we gained from that day, we did a write-up, you know, the organ organizers of the workshop and the speakers of that day. And this is basically where we try to lay down the whole idea of what is actionable interpretability, how we think it should be done, and where we think interpretability can help the most in the AI research."
+  },
+  {
+   "t": 3729,
+   "speaker": "Jekaterina Novikova",
+   "text": "And can you very quickly summarize for everyone who is listening to us right now, what is the main difference between just interpretability and the actionable interpretability that you can?"
+  },
+  {
+   "t": 3746,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah, so if you're a new interpretability researcher and I if I had one way to summarize what we mean when we say actionable interpretability is pick your problem, pick a problem that you care about, and try to research that. So something that is concrete that you can ground yourself on. Because it's very easy with interpretability to have all of these results and correlations and analysis and maybe forget about what we're trying to explain. And this happens to me all the time. This is why I like to use grounding, like a specific task or behavior that I'm I'm trying to understand."
+  },
+  {
+   "t": 3797,
+   "speaker": "Hadas Orgad",
+   "text": "So it's good to start with a bounded scenario where the behavior can be reliably elicited and measured. So, for example, with the jailbreaking scenario, I have a specific data set and I know how to jailbreak the model and I know how to elicit the harmful behavior. And then we can start specifying what evidence we can get from interpretability that can help us understand this behavior better and maybe, maybe try to also control it and change it, but this is not a necessary result. of actionable interpretability. It's it doesn't necessarily mean we need to fix a problem or improve the model. It means that we need to ground it in something consequential."
+  },
+  {
+   "t": 3844,
+   "speaker": "Hadas Orgad",
+   "text": "Now once we do that and we have the problem in mind, then many requirements for rigor already naturally stem from this. So we would want to we would want our exp explanations to be causal. we would want them to generalize across different paraphrases. we wouldn't we would want them to be specific. So let's say I find this mechanism that I say is doing X, I need to also show that it's not doing Y or all these other potentially related behaviors. and yeah and in the paper itself on interpretability can be actionable. We discuss this extensively. what kind of things we need to think about when we're doing interpretability and you know we also give their the there's some examples for where interpretability can be we believe can be especially useful in AI research."
+  },
+  {
+   "t": 3903,
+   "speaker": "Jekaterina Novikova",
+   "text": "I see. One topic that I'm particularly interested in is the difference between like a single-turn and the multi-turn interaction with the AI system. Is there in your opinion any difference between how to approach the weights, like the interpretation of the weights of the models or the behavior when you are having in mind a certain single-turn task versus multi-turn, like conversational task?"
+  },
+  {
+   "t": 3942,
+   "speaker": "Hadas Orgad",
+   "text": "Yeah. I would say multi-turn is inherently more challenging, for sure. this is why we should do that, because also because it's much more realistic, I think, of the way that we're using AI models today. and There are many, I think that there's a lot of room to do research on this area because I can just share a few of the problems that might arise. For example, if you look at the representations, there is a representational shift as you continue with the with the conversation. So if you know that a representation of some concept looks like that after one turn, it would probably shift after a few turns, even if it's the same concept."
+  },
+  {
+   "t": 3987,
+   "speaker": "Hadas Orgad",
+   "text": "If you do weight analysis, it might be very reasonable to think that you know, it invokes some mechanism in the first turn and it invokes another mechanism in the second turn. So we might want to use if we want to do an analysis on the weights, we might want to essentially use different models for every turn, right? Because you might intervene on these weights for this turn and on an other weights in another turn. So It's just a lot of moving parts and it I think we cannot just apply the same methods to multi turn scenario. We we need to think about it very carefully and think what it means that the model is doing multi-turn. It tracks some kind of state, it switches from one thing to another."
+  },
+  {
+   "t": 4037,
+   "speaker": "Hadas Orgad",
+   "text": "It remembers what was already in the in the context. So all these things open up so many new questions. And it's definitely underexplored right now."
+  },
+  {
+   "t": 4046,
+   "speaker": "Jekaterina Novikova",
+   "text": "Hadas, thank you so much. I really enjoyed the conversation And for everyone watching, you'll find the links to all the papers that we have mentioned today in the description And thanks for listening and see you next time on WiAIR."
+  },
+  {
+   "t": 4065,
+   "speaker": "Hadas Orgad",
+   "text": "Thank you, I had so much fun."
+  },
+  {
+   "t": 4068,
+   "speaker": "Jekaterina Novikova",
+   "text": "Thanks for watching this far. If you know a researcher who would get something out of this episode, please share it with them. Here is one more thing. I'd love for 50 % of you watching to be subscribers. If you enjoy these conversations with the brilliant women in AI research, just hit subscribe and it's the easiest way to support the show. It will help me to keep bringing you new guests and new episodes. now what should you watch next? I think you would love this one and this one. Check it out and I will see you in the next episode."
+  }
+ ]
+}

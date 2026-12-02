@@ -2,9 +2,9 @@
   {
     "id": "hadas-orgad",
     "name": "Dr. Hadas Orgad",
-    "title": "",
-    "bio": "",
-    "imageUrl": "https://i.ytimg.com/vi/N--9cQIdiq0/maxresdefault.jpg",
+    "title": "Research Fellow at the Kempner Institute, Harvard University, USA",
+    "bio": "Hadas Orgad is a Research Fellow at the Kempner Institute at Harvard University. She works on interpretability: looking inside language models to understand why they behave in ways we do not want, and what can be done about it. Her research examines how AI models organize behaviors and capabilities internally, and how that understanding can help predict and change model behavior. She is also one of the people behind actionable interpretability, the argument that interpretability research should start from a concrete, measurable problem rather than from a method in search of one. She and her collaborators started the first Actionable Interpretability workshop at ICML 2025, followed by a second edition at COLM in San Francisco. Her work includes \"Interpretability Can Be Actionable\" (ICML 2026), \"LLMs Know More Than They Show\" (ICLR 2025) and MIB, a Mechanistic Interpretability Benchmark (ICML 2025). She completed her PhD at the Technion – Israel Institute of Technology, supervised by Yonatan Belinkov.",
+    "imageUrl": "/images/guests/hadas-orgad.jpg",
     "episodes": [
       {
         "number": 27,
