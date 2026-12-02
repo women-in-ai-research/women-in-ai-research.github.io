@@ -1,5 +1,19 @@
 [
   {
+    "id": "hadas-orgad",
+    "name": "Dr. Hadas Orgad",
+    "title": "",
+    "bio": "",
+    "imageUrl": "https://i.ytimg.com/vi/N--9cQIdiq0/maxresdefault.jpg",
+    "episodes": [
+      {
+        "number": 27,
+        "title": "Can You Cut Harmful Behavior Out of an LLM? | Dr. Hadas Orgad, WiAIR Conversation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N--9cQIdiq0"
+      }
+    ]
+  },
+  {
     "id": "julie-kallini",
     "name": "Julie Kallini",
     "title": "PhD student at Stanford University, USA",

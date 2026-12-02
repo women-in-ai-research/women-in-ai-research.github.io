@@ -2740,5 +2740,140 @@
         "name": "Language, Cognition & the Brain"
       }
     ]
+  },
+  {
+    "id": "27",
+    "number": 27,
+    "slug": "27-can-you-cut-harmful-behavior-out-of-an-llm-dr",
+    "videoId": "N--9cQIdiq0",
+    "title": "Can You Cut Harmful Behavior Out of an LLM? | Dr. Hadas Orgad, WiAIR Conversation",
+    "description": "Can you find the tiny set of weights that lets an LLM give harmful answers, and switch them off without breaking the model? Dr. Hadas Orgad (Research Fellow, Kempner Institute, Harvard University) explains what interpretability reveals about jailbreaks, sycophancy and hallucinations.\n\nThe reasoning behind the research, from the researchers who did it. New explainers every week.\n\n🎙 WiAIR Episode 10 from Season 2 with Hadas Orgad (Kempner Institute, Harvard University)\n\nHadas explains how pruning about 0.0005% of a model's weights impairs its ability to produce harmful responses across harm types, from hate speech to malware, while the model can still recognize and explain why a request is harmful. She shows why reducing sycophancy also makes models worse at updating on credible sources, and why switching off a few creativity-linked components made Llama answer factual questions correctly. We also talk about actionable interpretability, LLMs editing other models' weights, why multi-turn conversations are harder to interpret, and her move from Israel to Harvard.\n\n⏱ Chapters\n0:00 Intro\n2:35 Art, creativity and research\n4:42 Moving from Israel to Harvard\n7:52 From gender bias to interpretability\n10:29 What happens inside a model during a jailbreak\n14:08 Finding the weights behind harmful responses (B-TAP)\n18:18 What a pruned model says when you jailbreak it\n20:18 One mechanism shared across harm types\n23:03 Producing harm vs recognizing it\n26:14 Publishing AI safety research responsibly\n29:35 Is sycophancy really about pleasing the user?\n34:27 Claude Opus 5 vs Sonnet 5: user pressure vs credible sources\n37:16 How models weigh tool results vs user claims\n38:55 Sycophancy and in-context updating share weights\n41:30 Do creativity and hallucination share a mechanism?\n44:32 The volcano example: hidden factual knowledge\n46:15 Data, training or weights: what shapes behaviour most?\n48:37 Why some behaviours can be separated and others can't\n51:31 Creativity and grounding in research\n53:29 LLMs that edit other LLMs' weights\n58:18 Will AI replace scientists?\n1:00:43 Actionable interpretability\n1:05:03 Interpreting multi-turn conversations\n\n📄 Papers discussed\n- Large Language Models Generate Harmful Responses Using a Distinct Mechanism, Shared Across Harm Types: https://arxiv.org/abs/2604.09544\n- Is Sycophancy a Form of In-Context Updating?: https://arxiv.org/abs/2610.28325\n- Creativity and Hallucinations Share Mechanisms in LLMs: https://arxiv.org/abs/2611.35273\n- LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations: https://arxiv.org/abs/2410.02707\n- Interpretability Can Be Actionable: https://arxiv.org/abs/2605.11161\n- Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications: https://arxiv.org/abs/2402.05162\n\n🔔 Subscribe: https://www.youtube.com/@WomeninAIResearch?sub_confirmation=1\nWiAIR (Women in AI Research): AI research through women's eyes. Made by researchers, for researchers.\n\n#LLMInterpretability #AISafety #WiAIR",
+    "publishedAt": "2026-12-02T16:00:38Z",
+    "publishDate": "December 2, 2026",
+    "durationSeconds": 4114,
+    "thumbnailUrl": "https://i.ytimg.com/vi/N--9cQIdiq0/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=N--9cQIdiq0",
+    "podcast": "WiAIR Podcast • Season 2",
+    "guests": [
+      "Dr. Hadas Orgad"
+    ],
+    "chapters": [
+      {
+        "time": "0:00",
+        "seconds": 0,
+        "title": "Intro"
+      },
+      {
+        "time": "2:35",
+        "seconds": 155,
+        "title": "Art, creativity and research"
+      },
+      {
+        "time": "4:42",
+        "seconds": 282,
+        "title": "Moving from Israel to Harvard"
+      },
+      {
+        "time": "7:52",
+        "seconds": 472,
+        "title": "From gender bias to interpretability"
+      },
+      {
+        "time": "10:29",
+        "seconds": 629,
+        "title": "What happens inside a model during a jailbreak"
+      },
+      {
+        "time": "14:08",
+        "seconds": 848,
+        "title": "Finding the weights behind harmful responses (B-TAP)"
+      },
+      {
+        "time": "18:18",
+        "seconds": 1098,
+        "title": "What a pruned model says when you jailbreak it"
+      },
+      {
+        "time": "20:18",
+        "seconds": 1218,
+        "title": "One mechanism shared across harm types"
+      },
+      {
+        "time": "23:03",
+        "seconds": 1383,
+        "title": "Producing harm vs recognizing it"
+      },
+      {
+        "time": "26:14",
+        "seconds": 1574,
+        "title": "Publishing AI safety research responsibly"
+      },
+      {
+        "time": "29:35",
+        "seconds": 1775,
+        "title": "Is sycophancy really about pleasing the user?"
+      },
+      {
+        "time": "34:27",
+        "seconds": 2067,
+        "title": "Claude Opus 5 vs Sonnet 5: user pressure vs credible sources"
+      },
+      {
+        "time": "37:16",
+        "seconds": 2236,
+        "title": "How models weigh tool results vs user claims"
+      },
+      {
+        "time": "38:55",
+        "seconds": 2335,
+        "title": "Sycophancy and in-context updating share weights"
+      },
+      {
+        "time": "41:30",
+        "seconds": 2490,
+        "title": "Do creativity and hallucination share a mechanism?"
+      },
+      {
+        "time": "44:32",
+        "seconds": 2672,
+        "title": "The volcano example: hidden factual knowledge"
+      },
+      {
+        "time": "46:15",
+        "seconds": 2775,
+        "title": "Data, training or weights: what shapes behaviour most?"
+      },
+      {
+        "time": "48:37",
+        "seconds": 2917,
+        "title": "Why some behaviours can be separated and others can't"
+      },
+      {
+        "time": "51:31",
+        "seconds": 3091,
+        "title": "Creativity and grounding in research"
+      },
+      {
+        "time": "53:29",
+        "seconds": 3209,
+        "title": "LLMs that edit other LLMs' weights"
+      },
+      {
+        "time": "58:18",
+        "seconds": 3498,
+        "title": "Will AI replace scientists?"
+      },
+      {
+        "time": "1:00:43",
+        "seconds": 3643,
+        "title": "Actionable interpretability"
+      },
+      {
+        "time": "1:05:03",
+        "seconds": 3903,
+        "title": "Interpreting multi-turn conversations"
+      }
+    ],
+    "topics": []
   }
 ]
