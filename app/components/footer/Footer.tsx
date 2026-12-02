@@ -25,7 +25,7 @@ function FooterBrand() {
         Women in AI Research
       </h3>
       <p className="text-wiair-light">
-        The reasoning behind the research, from the researchers who did it.
+        The reasoning behind AI research, from the women who did it. By researchers, for researchers.
       </p>
     </div>
   );
