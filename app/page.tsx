@@ -128,8 +128,7 @@ export default function Page() {
               WiAIR: The AI research podcast
             </h1>
             <p className="text-xl leading-relaxed text-gray-300 max-w-2xl">
-              Leading women researchers explain their latest AI papers: what they found, how they found it, and what it really means. 
-              <strong className="text-white font-semibold">Made by researchers, for researchers.</strong>
+              Leading women researchers explain their latest AI papers: what they found, how they found it, and what it really means. <strong className="text-white font-semibold">Made by researchers, for researchers.</strong>
             </p>
           </div>
 
