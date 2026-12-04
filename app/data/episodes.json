@@ -2874,6 +2874,19 @@
         "title": "Interpreting multi-turn conversations"
       }
     ],
-    "topics": []
+    "topics": [
+      {
+        "slug": "ai-safety-alignment",
+        "name": "AI Safety & Alignment"
+      },
+      {
+        "slug": "hallucinations-trustworthiness",
+        "name": "Hallucinations & Trustworthiness"
+      },
+      {
+        "slug": "interpretability-explainability",
+        "name": "Interpretability & Explainability"
+      }
+    ]
   }
 ]
