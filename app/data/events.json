@@ -24,6 +24,16 @@
         "durationSeconds": 502,
         "thumbnailUrl": "https://i.ytimg.com/vi/MhZ7sRqqmAk/maxresdefault.jpg",
         "youtubeUrl": "https://www.youtube.com/watch?v=MhZ7sRqqmAk"
+      },
+      {
+        "videoId": "lXvCIhbV31k",
+        "title": "Is Chain-of-Thought Faithful? Why Faithfulness Metrics Fail",
+        "description": "Do chain-of-thought faithfulness metrics actually measure faithfulness? A NeurIPS 2026 paper co-authored by Ana Marasović tested eight of them against ground truth, and most performed close to chance.\n\n🎙 Excerpt from WiAIR Episode 11 with Dr. Ana Marasović (University of Utah). Full conversation: https://www.youtube.com/watch?v=xYb6uokKKOo&t=2382s\n\nIn this clip, Ana explains why a popular test of chain-of-thought (CoT) faithfulness, which checks whether a model's answer changes with and without its reasoning, may measure self-consistency rather than faithfulness. She shows how accounting for position bias in multiple-choice questions changes the link between model size and reasoning faithfulness, and why a faithfulness score that tracks accuracy should make us suspicious. She also describes a new approach that measures faithfulness from model internals by unlearning individual reasoning steps.\n\n⏱ Chapters\n0:00 NeurIPS 2026: do CoT faithfulness metrics work?\n1:34 Does model size affect reasoning faithfulness?\n2:57 The with vs. without CoT test, and why Ana disagrees\n3:54 The 13B \"magic number\"\n4:49 Position bias and small models\n6:58 Unfaithfulness or disguised accuracy?\n7:24 Measuring faithfulness by unlearning reasoning steps\n8:22 Why a step that matters isn't the same as a faithful step\n\n📄 Papers discussed\n• Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth (NeurIPS 2026): https://arxiv.org/abs/2605.25052\n• Chain-of-Thought Unfaithfulness as Disguised Accuracy: https://arxiv.org/abs/2402.14897\n• Measuring Faithfulness in Chain-of-Thought Reasoning: https://arxiv.org/abs/2307.13702\n• On Measuring Faithfulness or Self-consistency of Natural Language Explanations: https://arxiv.org/abs/2311.07466\n• Measuring Chain of Thought Faithfulness by Unlearning Reasoning Steps: https://arxiv.org/abs/2502.14829\n\n🎧 Full Episode 11: https://www.youtube.com/watch?v=xYb6uokKKOo\n\n📝 Transcript & researcher page: https://women-in-ai-research.github.io/episodes/11-can-we-trust-ai-explanations-dr-ana-marasovic-on-ai/\n\n🔔 Subscribe: https://www.youtube.com/@WomeninAIResearch?sub_confirmation=1\n\nWiAIR (Women in AI Research): AI research through women's eyes. Made by researchers, for researchers.\n\n#ChainOfThought #Interpretability #WiAIR",
+        "publishedAt": "2026-12-10T16:00:28Z",
+        "publishDate": "December 10, 2026",
+        "durationSeconds": 548,
+        "thumbnailUrl": "https://i.ytimg.com/vi/lXvCIhbV31k/maxresdefault.jpg",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lXvCIhbV31k"
       }
     ]
   },
