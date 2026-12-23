@@ -1395,7 +1395,189 @@
   {
     "id": "14",
     "number": 14,
-    "slug": "14-how-does-ai-reflect-society-with-dr-maria-antoniak",
+    "slug": "14-wiair-heading-to-neurips-2025",
+    "videoId": "cBy5V295UJE",
+    "title": "WiAIR heading to NeurIPS 2025!",
+    "description": "WiAIR is heading to NeurIPS 2025 in San Diego! Subscribe for daily highlights.\n\nMusic: Now Or Never, Antonio De Giovanni\n\n#neurips #neurips2025 #airesearch #sandiego #wiair #wiairpodcast",
+    "publishedAt": "2025-11-25T16:01:05Z",
+    "publishDate": "November 25, 2025",
+    "durationSeconds": 48,
+    "thumbnailUrl": "https://i.ytimg.com/vi/cBy5V295UJE/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=cBy5V295UJE",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "15",
+    "number": 15,
+    "slug": "15-day-0-at-neurips-2025",
+    "videoId": "axznf6ng3JY",
+    "title": "Day 0 at NeurIPS 2025",
+    "description": "Jekaterina Novikova and WiAIR are at #neurips2025. It's day zero - registration, pre-conference social. \n\nDavid Kanter - a Founder, Board Member, and the Executive Director of @mlcommons  - presents the MLCommons non-profit. \n\nReyhaneh Hosseinpour - a Ph.D student in cognitive and neuroscience at UT Dallas and a first-timer at NeurIPS - speaks about her expectations from the conference. Reyhaneh is presenting her work \"Can You Spot the Virtual Patient?\" at the GenAI4Health workshop on Saturday, Dec 6th.\n\nSubscribe to see more of NeurIPS 2025!\n\n#neurips #wiair #wiairpodcast",
+    "publishedAt": "2025-12-02T17:00:07Z",
+    "publishDate": "December 2, 2025",
+    "durationSeconds": 142,
+    "thumbnailUrl": "https://i.ytimg.com/vi/axznf6ng3JY/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=axznf6ng3JY",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "16",
+    "number": 16,
+    "slug": "16-day-1-at-neurips-2025",
+    "videoId": "1vAJdWiWLAg",
+    "title": "Day 1 at NeurIPS 2025",
+    "description": "The day of the #WiML workshop at #neurips. \n\nWomen in AI - https://www.womeninai.co\n\nMusic: Now Or Never, Antonio De Giovanni\n\n#neurips2025 #wiair #wiairpodcast",
+    "publishedAt": "2025-12-03T17:00:05Z",
+    "publishDate": "December 3, 2025",
+    "durationSeconds": 721,
+    "thumbnailUrl": "https://i.ytimg.com/vi/1vAJdWiWLAg/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=1vAJdWiWLAg",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "17",
+    "number": 17,
+    "slug": "17-day-1-at-neurips-2025-the-youngest-attendee",
+    "videoId": "ulZsrVn5Bck",
+    "title": "Day 1 at NeurIPS 2025 - the youngest attendee",
+    "description": "I met the youngest ever #neurips attendee - he's just 2 months old! \nSpeaking with her mom about her experience of coming to the conference with the baby.\n\n#neurips2025 #wiair #wiairpodcast",
+    "publishedAt": "2025-12-03T20:00:53Z",
+    "publishDate": "December 3, 2025",
+    "durationSeconds": 180,
+    "thumbnailUrl": "https://i.ytimg.com/vi/ulZsrVn5Bck/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ulZsrVn5Bck",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "18",
+    "number": 18,
+    "slug": "18-day-2-at-neurips-2025-rich-sutton-zeynep-tufekci-posters",
+    "videoId": "dQo4UK8GYlI",
+    "title": "Day 2 at NeurIPS 2025 - Rich Sutton, Zeynep Tufekci, posters",
+    "description": "The second day at #neurips2025 started with crowds wishing to listen to the Rich Sutton's keynote. The other keynote talk and a lot of interesting posters at the poster sessions.\n\nMusic: Now Or Never, Antonio De Giovanni\n\n#neurips #wiair #wiairpodcast",
+    "publishedAt": "2025-12-04T13:01:29Z",
+    "publishDate": "December 4, 2025",
+    "durationSeconds": 188,
+    "thumbnailUrl": "https://i.ytimg.com/vi/dQo4UK8GYlI/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dQo4UK8GYlI",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "19",
+    "number": 19,
+    "slug": "19-day-3-at-neurips-2025-keynotes-and-posters",
+    "videoId": "n9mM3GPaDXQ",
+    "title": "Day 3 at NeurIPS 2025 - keynotes and posters",
+    "description": "Keynotes and posters on the third day of #neurips2025 in San Diego.\n\n• Yejin Choi gave a keynote The Art of (Artificial) Reasoning.\n• Melanie Mitchell gave a keynote On the Science of “Alien Intelligences”: Evaluating Cognitive Capabilities in Babies, Animals, and AI.\n• At the poster session, I speak with Melissa Pan about her work Why Do Multi-Agent LLM Systems Fail?\n\nMusic: Now Or Never, Antonio De Giovanni\n\n#neurips #wiair #wiairpodcast",
+    "publishedAt": "2025-12-05T07:37:36Z",
+    "publishDate": "December 5, 2025",
+    "durationSeconds": 446,
+    "thumbnailUrl": "https://i.ytimg.com/vi/n9mM3GPaDXQ/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=n9mM3GPaDXQ",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": [
+      {
+        "slug": "ai-agents-tool-use",
+        "name": "AI Agents & Tool Use"
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "number": 20,
+    "slug": "20-day-3-at-neurips-2025-in-san-diego-expo",
+    "videoId": "MeYVYKEQw0g",
+    "title": "Day 3 at NeurIPS 2025 in San Diego - Expo",
+    "description": "On the third day at #neurips2025 in San Diego I decided to visit the expo.\n\nMusic: Now Or Never, Antonio De Giovanni\n\n#neurips #wiair #wiairpodcast",
+    "publishedAt": "2025-12-05T16:00:46Z",
+    "publishDate": "December 5, 2025",
+    "durationSeconds": 153,
+    "thumbnailUrl": "https://i.ytimg.com/vi/MeYVYKEQw0g/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=MeYVYKEQw0g",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "21",
+    "number": 21,
+    "slug": "21-day-3-at-neurips-2025-afterparty-with-yejin-choi",
+    "videoId": "DNEHiIzsLmw",
+    "title": "Day 3 at NeurIPS 2025 - afterparty with Yejin Choi",
+    "description": "The third day at #neurips2025 - afterparty organized by Turing and Nvidia. Yejin Choi is giving some useful advice to AI researchers.\n\nMusic: Now Or Never, Antonio De Giovanni\n\n#neurips #wiair #wiairpodcast",
+    "publishedAt": "2025-12-05T22:00:31Z",
+    "publishDate": "December 5, 2025",
+    "durationSeconds": 93,
+    "thumbnailUrl": "https://i.ytimg.com/vi/DNEHiIzsLmw/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=DNEHiIzsLmw",
+    "podcast": "NeurIPS 2025",
+    "guests": [
+      "Yejin Choi"
+    ],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "22",
+    "number": 22,
+    "slug": "22-day-4-at-neurips-2025-yet-another-interesting-poster-and",
+    "videoId": "g4Mc3NSCny0",
+    "title": "Day 4 at NeurIPS 2025 - yet another interesting poster, and afterparty",
+    "description": "Posters on the fourth day of #neurips 2025 in San Diego, and a relaxing afterparty in the evening.\n\nXuechen Zhang explains why the standard \"SFT followed by RL\" approach does not work for small language models, and how BREAD helps with that.\n\nXuechen Zhang is currently seeking a full-time opportunity!\n\n#neurips2025 #wiair #wiairpodcast",
+    "publishedAt": "2025-12-06T17:01:17Z",
+    "publishDate": "December 6, 2025",
+    "durationSeconds": 556,
+    "thumbnailUrl": "https://i.ytimg.com/vi/g4Mc3NSCny0/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=g4Mc3NSCny0",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": [
+      {
+        "slug": "reasoning-generalization",
+        "name": "Reasoning & Generalization"
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "number": 23,
+    "slug": "23-neurips-is-over-but-not-our-coverage",
+    "videoId": "f-jGvJrfEfM",
+    "title": "NeurIPS is over, but not our coverage",
+    "description": "#NeurIPS 2025 in San Diego is now over, but the coverage on the #wiair channel definitely is not!  I’ll be sharing lots of #neurips2025 content with you over the next few weeks - interviews, awards, highlights of the research coming from Cohere, Anthropic, and many others. Stay tuned! \n\nAnd don't miss our full-length interview episode with Maria Antoniak, coming out tomorrow! Find a trailer here - https://youtu.be/n0kL7p7gELA\n\n#neurips #neurips2025 #wiair #wiairpodcast",
+    "publishedAt": "2025-12-09T20:07:41Z",
+    "publishDate": "December 9, 2025",
+    "durationSeconds": 86,
+    "thumbnailUrl": "https://i.ytimg.com/vi/f-jGvJrfEfM/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=f-jGvJrfEfM",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "24",
+    "number": 24,
+    "slug": "24-how-does-ai-reflect-society-with-dr-maria-antoniak",
     "videoId": "P-R0mU8_0U0",
     "title": "How Does AI Reflect Society, with Dr. Maria Antoniak",
     "description": "AI doesn’t just process text — it takes in our cultures, reflects our hierarchies, and can make existing power structures even stronger. \n\nIn this episode of Women in AI Research, Jekaterina Novikova and Malikeh Ehgaghi speak with Dr. Maria Antoniak (Assistant Professor at  the University of Colorado Boulder) about inclusivity in AI, the dynamics of cultural representation, what trust in AI really means, why LLMs tend to homogenize research cultures, and what maternal healthcare reveals about the deepest ethical challenges in this field.\n\nDon't have time for the full episode? Watch it in parts:\nPart 1 - https://youtu.be/YLguztL14Y\nPart 2 - https://youtu.be/Io_syVZjYg8\nPart 3 - https://youtu.be/UOy_Qsui5ag\n\nCHAPTERS:\n00:00 Introduction to Women in AI Research Podcast\n00:33 Guest introduction - Dr. Maria Antoniak\n02:58 Inclusivity in AI\n05:55 AI for Humanists: Bridging the Gap\n08:29 Connection to Ukraine: Values and Lessons\n13:45 Trust and Privacy in AI Interactions\n14:39 Personal Disclosures in AI Conversations\n22:38 Taxonomy of Sensitive Information\n25:16 Researcher Perspectives on AI Usage\n28:52 Cultural Representation in AI Systems\n35:52 Cultural NLP and Its Challenges\n37:42 Evaluating Cultural Alignment in AI\n43:09 Cultural Evaluation Methods in Research\n47:41 AI in Maternal and Reproductive Health\n51:05 Guiding Principles for AI in Maternal Health\n54:10 Engaging Stakeholders in Healthcare AI\n01:02:35 Enhancing Agency in Healthcare AI\n01:06:22 Learning from Maternal Health Traditions\n\nREFERENCES:\n17:25 Trust No Bot (https://arxiv.org/abs/2407.11438)\n24:14 A Large-Scale Analysis of Public-Facing, Community-Built Chatbots on Character.AI (https://arxiv.org/abs/2505.13354)\n28:57 LLMs as Rsearch Tools (https://arxiv.org/abs/2411.05025)\n36:03 Culture is Not Trivia (https://arxiv.org/abs/2502.12057)\n37:48 Research Borderlands (https://arxiv.org/abs/2506.00784)\n50:54 NLP for Maternal Healthcare (https://dl.acm.org/doi/abs/10.1145/3630106.3658982)\n01:00:03 Data Feminism (https://data-feminism.mitpress.mit.edu/)\n01:04:10 Epistemic Diversity and Knowledge Collapse in Large Language Models (https://arxiv.org/abs/2510.04226)\n01:09:21 Empire of AI (https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/)\n\n🎧 Subscribe to stay updated on new episodes spotlighting brilliant women shaping the future of AI.\n\nWiAIR website:\n♾️  https://women-in-ai-research.github.io\n\nFollow us at:\n♾️ LinkedIn:  https://www.linkedin.com/company/women-in-ai-research/  \n♾️ Bluesky:   https://bsky.app/profile/wiair.bsky.social\n♾️ X (Twitter):   https://x.com/WiAIR_podcast\n\n#AI #NLP #LLMs #AIbias #WomenInAI #AIResearch #CulturalAnalytics #WomenInAIResearch #EthicalAI #wiair #wiairpodcast #SocietyAndAI",
@@ -1508,9 +1690,381 @@
     ]
   },
   {
-    "id": "15",
-    "number": 15,
-    "slug": "15-do-llms-understand-meaning-neuroscience-evaluation-and-the-future-of",
+    "id": "25",
+    "number": 25,
+    "slug": "25-neurips-2025-in-san-diego-yejin-choi-on-small-language",
+    "videoId": "ZYPCure-Jf8",
+    "title": "NeurIPS 2025 in San Diego, Yejin Choi on Small Language Models",
+    "description": "#NeurIPS 2025 Highlight - Yejin Choi (https://scholar.google.com/citations?user=vhP-tlcAAAAJ&hl=en) breaks down why the future of AI won't come from scraping more internet data, but from synthetic data that never existed online.\n\n#NeurIPS2025 #YejinChoi #AIResearch #SyntheticData #SLMS #MachineLearning #AITrends #WomenInAI #wiair #wiairpodcast",
+    "publishedAt": "2025-12-11T16:00:59Z",
+    "publishDate": "December 11, 2025",
+    "durationSeconds": 191,
+    "thumbnailUrl": "https://i.ytimg.com/vi/ZYPCure-Jf8/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ZYPCure-Jf8",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "26",
+    "number": 26,
+    "slug": "26-neurips-2025-in-san-diego-marzyeh-ghassemi-on-the-life",
+    "videoId": "QCJt1SBEQsA",
+    "title": "NeurIPS 2025 in San Diego, Marzyeh Ghassemi on the life in academia",
+    "description": "What is life in academia really like? At #NeurIPS 2025, @mit professor Marzyeh Ghassemi (https://scholar.google.ca/citations?user=9RyeFYwAAAAJ&hl=en) shares honest advice on flexibility, responsibility, choosing the right advisor, and why community matters more than prestige.\n\n💡 \"You’re choosing the people you'll work with for the next 40 years.\"\n\n#NeurIPS2025 #MarzyehGhassemi #Academia #lifeinacademia #academiclife #AIResearch #WiML #WomenInAI #wiair #wiairpodcast",
+    "publishedAt": "2025-12-14T16:00:44Z",
+    "publishDate": "December 14, 2025",
+    "durationSeconds": 242,
+    "thumbnailUrl": "https://i.ytimg.com/vi/QCJt1SBEQsA/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=QCJt1SBEQsA",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "27",
+    "number": 27,
+    "slug": "27-neurips-2025-in-san-diego-with-leilani-gilpin",
+    "videoId": "faCNafQlX94",
+    "title": "NeurIPS 2025 in San Diego, with Leilani Gilpin",
+    "description": "At #NeurIPS 2025, @ucsantacruz professor Leilani Gilpin (https://people.ucsc.edu/~lgilpin/) shares why mentoring at Women in Machine Learning matters—and why building trustworthy, explainable AI is critical as ML systems make real-world decisions.\n\nFrom self-driving cars to large language models, this is a reminder that the future of AI depends on who builds it and how we guide the next generation.\n\n#NeurIPS2025 #WomenInAI #TrustworthyAI #MachineLearning #PhDLife #wiair #wiairpodcast",
+    "publishedAt": "2025-12-15T17:01:14Z",
+    "publishDate": "December 15, 2025",
+    "durationSeconds": 187,
+    "thumbnailUrl": "https://i.ytimg.com/vi/faCNafQlX94/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=faCNafQlX94",
+    "podcast": "NeurIPS 2025",
+    "guests": [
+      "Leilani Gilpin"
+    ],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "28",
+    "number": 28,
+    "slug": "28-neurips-2025-in-san-diego-wei-xu-s-advice-for",
+    "videoId": "0LXgnH5c_1g",
+    "title": "NeurIPS 2025 in San Diego, Wei Xu's Advice for Women in Generative AI",
+    "description": "What really matters -- beyond the papers and keynotes? Get your hands dirty!\n\nIn this episode of #WiAIRpodcast, host Jekaterina Novikova shares highlights from #NeurIPS2025 in San Diego and sits down with Wei Xu, Associate Professor of Computer Science at @georgiatech,  during the Women in Machine Learning workshop.\n\n#neurips #WomenInAI #AIResearch #GenerativeAI #WomenInMachineLearning #PhDLife #wiair",
+    "publishedAt": "2025-12-16T17:00:01Z",
+    "publishDate": "December 16, 2025",
+    "durationSeconds": 298,
+    "thumbnailUrl": "https://i.ytimg.com/vi/0LXgnH5c_1g/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=0LXgnH5c_1g",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "29",
+    "number": 29,
+    "slug": "29-the-illusion-of-thinking-explained-neurips-2025-in-san-diego",
+    "videoId": "qD0_aHQvdR8",
+    "title": "The Illusion of Thinking Explained, NeurIPS 2025 in San Diego",
+    "description": "Do today’s reasoning language models actually reason — or do they just appear to?\n\nIn this #NeurIPS 2025 highlight, Parshin Shojaee @Apple breaks down the ideas behind the widely discussed paper \"The Illusion of Thinking\", offering a deep dive into how modern reasoning models behave as problem complexity increases.\n\nThe paper sparked intense debate on social media — from context length concerns to task feasibility — and Parshin directly addresses these critiques, clarifying what holds up after rebuttal and what remains an open research question.\n\nPAPER:\n• The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity - https://arxiv.org/abs/2506.06941\n\n#neurips2025 #ai #illusionofthinking #LargeLanguageModels #LLMs #ReasoningModels #AIResearch #WomenInAI #wiair #wiairpodcast",
+    "publishedAt": "2025-12-17T17:01:24Z",
+    "publishDate": "December 17, 2025",
+    "durationSeconds": 1007,
+    "thumbnailUrl": "https://i.ytimg.com/vi/qD0_aHQvdR8/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=qD0_aHQvdR8",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": [
+      {
+        "slug": "reasoning-generalization",
+        "name": "Reasoning & Generalization"
+      }
+    ]
+  },
+  {
+    "id": "30",
+    "number": 30,
+    "slug": "30-neurips-2025-in-san-diego-do-llms-lose-diversity-after",
+    "videoId": "xbZAtmNdaLg",
+    "title": "NeurIPS 2025 in San Diego. Do LLMs Lose Diversity After RL? Yejin Choi Explains",
+    "description": "Why do large language models feel less creative after RL and fine-tuning?\n\nPAPER LINK:\n• Artificial Hivemind (Best paper award at #NeurIPS 2025): https://arxiv.org/abs/2510.22954\n• One of the authors of Artificial Hivemind was a guest on our podcast: https://youtu.be/SL8reoM8pGE\n\nYejin Choi (@stanford and @NVIDIA ) breaks down a surprising and widely observed phenomenon in LLM training:\n👉 Pre-training produces rich, diverse distributions\n👉 Post-training (SFT & RL) can skew answers and reduce creativity\n\nDrawing on award-winning research (including the Artificial Hivemind paper), she explains why both observations can be true at the same time, and how factors like data diversity, entropy control, and experimental setup determine whether models generalize, or collapse.\n\nA must-watch for anyone building, training, or evaluating LLMs.\n\n#YejinChoi #neurips2025 #LLMTraining #RLHF #Pretraining #AIResearch\n#LargeLanguageModels #MachineLearning #DeepLearning #wiair #wiairpodcast",
+    "publishedAt": "2025-12-18T16:01:29Z",
+    "publishDate": "December 18, 2025",
+    "durationSeconds": 150,
+    "thumbnailUrl": "https://i.ytimg.com/vi/xbZAtmNdaLg/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=xbZAtmNdaLg",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "31",
+    "number": 31,
+    "slug": "31-neurips-2025-in-san-diego-we-jailbroke-every-frontier-model",
+    "videoId": "JtlAMnZQVmU",
+    "title": "NeurIPS 2025 in San Diego. We Jailbroke Every Frontier Model",
+    "description": "How robust are today’s frontier AI models—really?\n\nIn this post #NeurIPS2025 episode, Sara Price (AI safety researcher at @anthropic-ai ) walks us through a surprisingly simple black-box attack that successfully jailbreaks frontier text, vision, and audio models—often with very high attack success rates.\n\nThe key insight?\nYou don’t need clever prompts or handcrafted exploits. Random augmentations + large-scale sampling are enough to expose deep vulnerabilities in standard policy-based LLMs.\n\nLINKS:\nPaper \"Best-of-N Jailbreaking\" - https://arxiv.org/abs/2412.03556\nProject - https://jplhughes.github.io/bon-jailbreaking\n\n#NeurIPS  #anthropic #AdversarialRobustness #MLSecurity #TrustworthyAI\n#AIResearchCommunity #PhDLife #AcademicResearch #wiair #wiairpodcast",
+    "publishedAt": "2025-12-19T16:00:34Z",
+    "publishDate": "December 19, 2025",
+    "durationSeconds": 600,
+    "thumbnailUrl": "https://i.ytimg.com/vi/JtlAMnZQVmU/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=JtlAMnZQVmU",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": [
+      {
+        "slug": "ai-safety-alignment",
+        "name": "AI Safety & Alignment"
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "number": 32,
+    "slug": "32-neurips-2025-in-san-diego-the-leaderboard-illusion-how-llm",
+    "videoId": "URhovF3RxxI",
+    "title": "NeurIPS 2025 in San Diego. The Leaderboard Illusion: How LLM Rankings Are Gamed",
+    "description": "#NeurIPS has become the place where the future of AI evaluation is debated -- and this paper sparked one of the strongest discussions this year.\n\nIn this talk, Shivalika Singh (Research Engineer @CohereAI ) presents \"The Leaderboard Illusion\", a #NeurIPS2025 paper that takes a systematic look at Chatbot Arena, the widely used platform for ranking #LLM. The study reveals how leaderboard positions can be influenced by private variant testing, uneven sampling rates, and selective deprecations, showing that top spots aren't always just about model strength.\n\nThe paper sparked a highly visible discussion across the AI community, with voices like @AndrejKarpathy , Sara Hooker, and many others weighing in with opinions, critiques, and clarifications -- fueling a debate about transparency, fairness, and best practices in LLM evaluation.\n\nLINK:\nPaper \"The Leaderboard Illusion\" - https://arxiv.org/abs/2504.20879\n\nCHAPTERS:\n00:00 Introduction to the Leaderboard Illusion\n02:15 Issues with Private Testing Practices\n03:59 Data Access Asymmetries and Their Impact\n06:01 Model Deprecation and Its Consequences\n08:44 Recommendations for Fairness in Leaderboards\n10:25 Motivation Behind the Study\n12:00 Critiques and Responses from the Community\n15:00 Future Directions in Model Evaluation\n\nThis talk is a must-watch for AI researchers, PhD students, and industry practitioners who rely on leaderboards to guide research, deployment, and investment decisions -- and who want to understand the forces shaping what \"top-performing\" really means.\n\n#NeurIPS2025 #AIResearch #LLM #LargeLanguageModels #MachineLearning #ChatbotArena #AILeaderboard #AICommunity #PhDInAI #AIBenchmarking #wiair #wiairpodcast",
+    "publishedAt": "2025-12-20T16:00:56Z",
+    "publishDate": "December 20, 2025",
+    "durationSeconds": 1005,
+    "thumbnailUrl": "https://i.ytimg.com/vi/URhovF3RxxI/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=URhovF3RxxI",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [
+      {
+        "time": "00:00",
+        "seconds": 0,
+        "title": "Introduction to the Leaderboard Illusion"
+      },
+      {
+        "time": "02:15",
+        "seconds": 135,
+        "title": "Issues with Private Testing Practices"
+      },
+      {
+        "time": "03:59",
+        "seconds": 239,
+        "title": "Data Access Asymmetries and Their Impact"
+      },
+      {
+        "time": "06:01",
+        "seconds": 361,
+        "title": "Model Deprecation and Its Consequences"
+      },
+      {
+        "time": "08:44",
+        "seconds": 524,
+        "title": "Recommendations for Fairness in Leaderboards"
+      },
+      {
+        "time": "10:25",
+        "seconds": 625,
+        "title": "Motivation Behind the Study"
+      },
+      {
+        "time": "12:00",
+        "seconds": 720,
+        "title": "Critiques and Responses from the Community"
+      },
+      {
+        "time": "15:00",
+        "seconds": 900,
+        "title": "Future Directions in Model Evaluation"
+      }
+    ],
+    "topics": [
+      {
+        "slug": "evaluation-benchmarks",
+        "name": "Evaluation & Benchmarks"
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "number": 33,
+    "slug": "33-neurips-2025-in-san-diego-yejin-choi-explains-what-s",
+    "videoId": "IuwmI9Hd1bY",
+    "title": "NeurIPS 2025 in San Diego. Yejin Choi Explains What’s Fundamentally Wrong With How We Train LLMs 🤯",
+    "description": "What's missing in today's AI paradigms if we truly want to go beyond human intelligence?\n\nAt #NeurIPS2025, Yejin Choi breaks down a core limitation of modern large language models: they learn passively -- consuming massive amounts of internet data without agency, curiosity, or interaction. \nYejin argues for a future of AI that is proactive, interactive, and continually learning -- even questioning one of ML's most sacred rules: never mix training and testing.\n\n#ArtificialIntelligence #NeurIPS #LargeLanguageModels #AIResearch #BeyondHumanIntelligence #ContinualLearning #TestTimeTraining #FutureOfAI #MLResearch #AICommunity #wiair #wiairpodcast",
+    "publishedAt": "2025-12-21T16:00:29Z",
+    "publishDate": "December 21, 2025",
+    "durationSeconds": 171,
+    "thumbnailUrl": "https://i.ytimg.com/vi/IuwmI9Hd1bY/sddefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=IuwmI9Hd1bY",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "34",
+    "number": 34,
+    "slug": "34-neurips-2025-in-san-diego-treasure-hunt",
+    "videoId": "K3BUpKag_nA",
+    "title": "NeurIPS 2025 in San Diego. Treasure Hunt",
+    "description": "How do we give language models explicit control over what they generate—without retraining from scratch or exploding data requirements?\n\nIn this #NeurIPS 2025 highlight, Julia Kreutzer (Senior Research Scientist at @CohereAI ) presents \"Treasure Hunt\", a simple yet powerful idea:\n• add lightweight markers during fine-tuning that models can later retrieve at inference time to unlock better performance, especially for underrepresented domains, tasks, and languages.\n\nLINKS:\nTreasure Hunt: Real-time Targeting of the Long Tail using Training-Time Markers - https://arxiv.org/abs/2506.14702\n\n👉 Subscribe for more NeurIPS insights, research deep dives, and behind-the-scenes conversations with leading AI researchers.\n\n#AI #MachineLearning #DeepLearning #NLP #LLMs #GenerativeAI #NeurIPS2025 #AIResearch #ControllableGeneration #PromptEngineering #MultilingualAI #DataEfficiency #LongTailAI #WomenInAI #ResearchTalks #wiair #wiairpodcast",
+    "publishedAt": "2025-12-22T15:45:02Z",
+    "publishDate": "December 22, 2025",
+    "durationSeconds": 560,
+    "thumbnailUrl": "https://i.ytimg.com/vi/K3BUpKag_nA/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=K3BUpKag_nA",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": [
+      {
+        "slug": "multilingual-ai-tokenization",
+        "name": "Multilingual AI & Tokenization"
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "number": 35,
+    "slug": "35-neurips-2025-in-san-diego-deep-learning-secrets",
+    "videoId": "oRc__glKUYg",
+    "title": "NeurIPS 2025 in San Diego. Deep Learning Secrets",
+    "description": "In this post #NeurIPS2025 episode, Linara Adilova shares the work on relative flatness in deep learning — a concept that could explain why neural networks generalize so well.\n\nKey insights:\n• How relative flatness differs from neural collapse\n• Experiments showing why flatness may be necessary for generalization\n• The layer-wise behavior of networks and what it means for future AI research\n\nLINKS:\nFlatness is Necessary, Neural Collapse is Not: Rethinking Generalization via Grokking - https://arxiv.org/abs/2509.17738\n\n🔔 Subscribe for more WiAIR insights from top AI conferences.\n\n#NeurIPS2025 #DeepLearning #MachineLearning #AIResearch #WomenInAI #NeuralCollapse #RelativeFlatness #AITheory #DeepLearningInsights #Transformers #ResNet #Generalization #AIConference #NeurIPSHighlights #DeepLearningResearch #wiair #wiairpodcast",
+    "publishedAt": "2025-12-23T16:01:31Z",
+    "publishDate": "December 23, 2025",
+    "durationSeconds": 502,
+    "thumbnailUrl": "https://i.ytimg.com/vi/oRc__glKUYg/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=oRc__glKUYg",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": [
+      {
+        "slug": "reasoning-generalization",
+        "name": "Reasoning & Generalization"
+      }
+    ]
+  },
+  {
+    "id": "36",
+    "number": 36,
+    "slug": "36-neurips-2025-in-san-diego-do-ai-models-really-understand",
+    "videoId": "ADncPso9cbU",
+    "title": "NeurIPS 2025 in San Diego. Do AI Models Really Understand Emotions?",
+    "description": "Ever wondered if AI can think emotionally like humans? 🤔 At #NeurIPS 2025, Sree Bhattacharya, a PhD student at @pennstate, shares research on how Large Language Models (LLMs) reason about emotions - and where they fall short.\n\nKey insights:\n• AI interprets emotions differently from humans.\n• LLMs can predict emotions but struggle with emotional reasoning.\n• The implications for AI in mental health, decision-making, and social science simulations.\n\nLINKS:\nDo Machines Think Emotionally? Cognitive Appraisal Analysis of Large\nLanguage Models - https://arxiv.org/abs/2508.05880\n\n🔔 Subscribe to Women in AI Research for more behind-the-scenes insights from top AI conferences and the latest breakthroughs.\n\n#AI #NeurIPS2025 #LLM #AffectiveComputing #MultimodalAI #WomenInAI #ArtificialIntelligence #EmotionalAI #PhDResearch #MachineLearning #wiair #wiairpodcast",
+    "publishedAt": "2025-12-24T16:00:23Z",
+    "publishDate": "December 24, 2025",
+    "durationSeconds": 614,
+    "thumbnailUrl": "https://i.ytimg.com/vi/ADncPso9cbU/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ADncPso9cbU",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": [
+      {
+        "slug": "language-cognition-brain",
+        "name": "Language, Cognition & the Brain"
+      }
+    ]
+  },
+  {
+    "id": "37",
+    "number": 37,
+    "slug": "37-neurips-2025-in-san-diego-charting-the-future-of-ai",
+    "videoId": "DogbPRjWX1k",
+    "title": "NeurIPS 2025 in San Diego. Charting the Future of AI: Building a Model Atlas",
+    "description": "Join Jekaterina from @WomeninAIResearch  as she dives into the most exciting highlights from #NeurIPS 2025! 🚀\n\nIn this episode, we explore an approach to understanding millions of AI models through the concept of a Model Atlas. Eliahu Horwitz from @HebrewUniversity explains how we can treat every model as a data point and map their relationships, performance, and evolution - unlocking new possibilities for:\n\n• Model forensics & provenance tracking\n• Meta-ML research and community insights\n• Model discovery & routing at @HuggingFace  scale\n\n#NeurIPS2025 #AIResearch #MachineLearning #ModelAtlas #MetaLearning #NLP #ComputerVision #AITrends #WomenInAI #HuggingFace #DeepLearning #wiair #wiairpodcast",
+    "publishedAt": "2025-12-25T16:00:16Z",
+    "publishDate": "December 25, 2025",
+    "durationSeconds": 802,
+    "thumbnailUrl": "https://i.ytimg.com/vi/DogbPRjWX1k/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=DogbPRjWX1k",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": [
+      {
+        "slug": "open-science-data",
+        "name": "Open Science & Data"
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "number": 38,
+    "slug": "38-neurips-2025-in-san-diego-causal-representations-from-observational-data",
+    "videoId": "DrbqwNhHK9Y",
+    "title": "NeurIPS 2025 in San Diego. Causal Representations from Observational Data",
+    "description": "In this #NeurIPS 2025 highlight, Dingling Yao (ISTA Austria) presents a compelling framework for evaluating causal representation learning using purely observational data - with a fascinating real-world case study from ecology 🐜\n\nKey insights:\n• High-performing representations can still fail causal inference\n• Causal representation learning is a measurement problem\n• T-MEX score allows researchers to evaluate causal representations without randomized interventions\n\nLINKS:\nThe third pillar of causal analysis? A measurement perspective on causal representations - https://arxiv.org/abs/2505.17708\n\n👉 Subscribe for more NeurIPS insights, research deep dives, and behind-the-scenes conversations with leading AI researchers.\n\n#NeurIPS2025 #CausalInference #CausalML #RepresentationLearning #AIResearch #MachineLearning #ObservationalData #ModelEvaluation #MLResearch #WomenInAI #WiAIR #PhDLife #AIConference #wiair #wiairpodcast",
+    "publishedAt": "2025-12-26T16:00:21Z",
+    "publishDate": "December 26, 2025",
+    "durationSeconds": 899,
+    "thumbnailUrl": "https://i.ytimg.com/vi/DrbqwNhHK9Y/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=DrbqwNhHK9Y",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "39",
+    "number": 39,
+    "slug": "39-neurips-2025-in-san-diego-scaling-causal-discovery-to-massive",
+    "videoId": "eBzSMNgWjRk",
+    "title": "NeurIPS 2025 in San Diego. Scaling Causal Discovery to Massive Graphs",
+    "description": "How do you scale causal discovery to tens of thousands of variables—without sacrificing theoretical guarantees?\n\nIn this #NeurIPS 2025 research highlight, Ashka Shah @UChicago  presents a provably correct divide-and-conquer framework for causal discovery that tackles one of the field’s biggest bottlenecks: scalability.\n\nYou’ll learn:\n• Why existing causal discovery methods don’t scale\n• How divide-and-conquer can work with latent confounders\n• The role of superstructures and when domain knowledge is (or isn’t) needed\n\nLINKS:\nCausal Discovery over High-Dimensional Structured Hypothesis Spaces with Causal Graph Partitioning - https://arxiv.org/abs/2406.06348\n\n📌 Subscribe to @WomeninAIResearch for in-depth research conversations, conference insights, and behind-the-scenes perspectives from leading women in AI.\n\n#CausalDiscovery #NeurIPS2025 #AIResearch #MachineLearning #AIForScience #CausalInference #GraphLearning #ScalableAI #MLTheory #ResearchTalk #PhDLife #AcademicResearch #WomenInAI #WiAIR #AICommunity #wiairpodcast",
+    "publishedAt": "2025-12-27T16:01:07Z",
+    "publishDate": "December 27, 2025",
+    "durationSeconds": 706,
+    "thumbnailUrl": "https://i.ytimg.com/vi/eBzSMNgWjRk/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=eBzSMNgWjRk",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "40",
+    "number": 40,
+    "slug": "40-neurips-2025-in-san-diego-born-with-a-silver-spoon",
+    "videoId": "Qqpv8lFg4cY",
+    "title": "NeurIPS 2025 in San Diego. Born With a Silver Spoon? Socioeconomic Bias in LLMs",
+    "description": "Do large language models empathize differently based on socioeconomic status?\n\nAt NeurIPS 2025, Smriti Singh presents \"Born with a Silver Spoon\" - a study investigating socioeconomic bias in large language models and how it interacts with gender, race, location, and moral reasoning.\n\nWe explore:\n• Whether LLMs favor high-income vs. low-income individuals\n• A new benchmark dataset evaluating empathy, moral judgment, and narrative bias\n• Why \"this just reflects real-world statistics\" is not an acceptable answer for AI deployed in hiring, healthcare, or justice systems\n\nLINKS:\nBorn With a Silver Spoon? Investigating Socioeconomic Bias in Large\nLanguage Models - https://arxiv.org/abs/2403.14633\n\n🔔 Subscribe to Women in AI Research for more behind-the-scenes insights from top AI conferences and the latest breakthroughs.\n\n#neurips2025 #AIResearch #LargeLanguageModels #LLMs #AIFairness #BiasInAI #EthicalAI #ResponsibleAI #AIAlignment #MachineLearning #DeepLearning #AISafety #AIForGood #AIInIndustry #WomenInAI #wiair #wiairpodcast",
+    "publishedAt": "2025-12-28T16:00:40Z",
+    "publishDate": "December 28, 2025",
+    "durationSeconds": 973,
+    "thumbnailUrl": "https://i.ytimg.com/vi/Qqpv8lFg4cY/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Qqpv8lFg4cY",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": [
+      {
+        "slug": "bias-fairness-culture",
+        "name": "Bias, Fairness & Culture"
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "number": 41,
+    "slug": "41-neurips-2025-in-san-diego-building-knowledge-graphs-from-text",
+    "videoId": "hLDKW3-OKUA",
+    "title": "NeurIPS 2025 in San Diego. Building Knowledge Graphs from Text with LLMs - KGGen Explained",
+    "description": "Join Jekaterina from  @WomeninAIResearch   as she dives into the most exciting highlights from #NeurIPS 2025! 🚀\n\nIn this talk, Belinda Mo from @stanford presents KGGen, a method for extracting traditional subject-predicate-object knowledge graphs directly from plain text (e.g., Wikipedia articles) using state-of-the-art LLMs.\n\nPAPER LINK:\nKGGen: Extracting Knowledge Graphs from Plain Text with Language Models - https://arxiv.org/abs/2502.09956\n\nYou'll learn:\n\n• Why deduplication matters more as corpora scale\n• Why enforcing an ontology hurt performance, and when structured ontologies may still be useful\n• Which models were tested (GPT-4o, Gemini, Claude Sonnet) and whether large models are strictly necessary\n\n#ArtificialIntelligence #MachineLearning #LargeLanguageModels #KnowledgeGraphs #AIResearch #NLP #LLMs #GraphLearning #InformationExtraction #AIPhD #ResearchTalk #AIConference #DeepLearning #AIEngineering #wiair #wiairpodcast",
+    "publishedAt": "2025-12-29T16:01:08Z",
+    "publishDate": "December 29, 2025",
+    "durationSeconds": 401,
+    "thumbnailUrl": "https://i.ytimg.com/vi/hLDKW3-OKUA/maxresdefault.jpg",
+    "youtubeUrl": "https://www.youtube.com/watch?v=hLDKW3-OKUA",
+    "podcast": "NeurIPS 2025",
+    "guests": [],
+    "chapters": [],
+    "topics": []
+  },
+  {
+    "id": "42",
+    "number": 42,
+    "slug": "42-do-llms-understand-meaning-neuroscience-evaluation-and-the-future-of",
     "videoId": "PQx4IvJR8Bg",
     "title": "Do LLMs Understand Meaning? Neuroscience, Evaluation, and the Future of AI, with Dr. Maria Ryskina",
     "description": "Do large language models actually understand meaning — or are we over-interpreting impressive behavior?\n\nIn this episode, we speak with Dr. Maria Ryskina, CIFAR AI Safety Postdoctoral Fellow at the Vector Institute for AI, whose research bridges neuroscience, cognitive science, and artificial intelligence. Together, we unpack what the brain can (and cannot) teach us about modern AI systems — and why current evaluation paradigms may be missing something fundamental.\n\nWe explore how language models can predict brain activity in regions linked to visual processing, what this reveals about cross-modal knowledge, and why scale alone may not resolve deeper conceptual gaps in AI. The conversation also tackles the growing importance of interpretability, especially as AI systems become more embedded in high-stakes, real-world contexts.\n\nBeyond technical questions, Maria shares why community matters in AI research, particularly for underrepresented groups — and how diversity directly shapes the kinds of scientific questions we ask and the systems we ultimately build.\n\nCHAPTERS\n00:00 Introduction - Dr. Maria Ryskina\n02:42 Community Building in AI\n10:40 Representation, Lived Experience, and AI Research\n14:17 AI Meets Cognitive Neuroscience\n23:04 Brain Alignment and Conceptual Meaning in Language Models\n30:38 World Knowledge and the EWoK Framework\n42:37 Evaluating What Models Know\n51:15 Biological Inspiration, Alignment, and the Future of AI\n\nREFERENCES\n11:41 Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification (https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf)\n12:36 Stereotypes and Smut: The (Mis)representation of Non-cisgender Identities by Text-to-Image Models (https://aclanthology.org/2023.findings-acl.502)\n17:38 Language models align with brain regions that represent concepts across modalities (https://arxiv.org/abs/2508.11536)\n30:53 Elements of World Knowledge (EWoK): A Cognition-Inspired Framework for Evaluating Basic World Knowledge in Language Models (Paper - https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.38/133506, project - https://ewok-core.github.io)\n49:13 Prompting is not a substitute for probability measurements in large language models (https://aclanthology.org/2023.emnlp-main.306/)\n50:04 Auxiliary task demands mask the capabilities of smaller language models (https://openreview.net/forum?id=U5BUzSn4tD)\n\n🎧 Subscribe to stay updated on new episodes spotlighting brilliant women shaping the future of AI.\n\nWiAIR website:\n♾️  https://women-in-ai-research.github.io\n\nFollow us at:\n♾️ LinkedIn:  https://www.linkedin.com/company/women-in-ai-research/  \n♾️ Bluesky:   https://bsky.app/profile/wiair.bsky.social\n♾️ X (Twitter):   https://x.com/WiAIR_podcast\n\n#ArtificialIntelligence #LanguageModels #AIResearch #Neuroscience #Interpretability #AIEvaluation #CognitiveScience #LLMs #AISafety #ResponsibleAI #WomenInAI #AIResearchers #ResearchPodcast #wiair #wiairpodcast",
@@ -1577,9 +2131,9 @@
     ]
   },
   {
-    "id": "16",
-    "number": 16,
-    "slug": "16-women-in-ai-research-our-2025-breakthrough-year-neurips-awards",
+    "id": "43",
+    "number": 43,
+    "slug": "43-women-in-ai-research-our-2025-breakthrough-year-neurips-awards",
     "videoId": "qnsEUhUQmwU",
     "title": "Women in AI Research: Our 2025 Breakthrough Year (NeurIPS, Awards & Behind-the-Scenes Moments)",
     "description": "2025 was the year Women in AI Research became real.\n\nIn this special year-end wrap-up episode, I reflect on the moments that shaped WiAIR -- from attending NeurIPS under the Women in AI Research banner, to becoming finalists for the Quill Podcast Awards, to building a global community of researchers, students, and practitioners who care deeply about the human side of AI research.\n\nYou'll see:\n🏆 How WiAIR made it to the finals of the Quill Podcast Awards\n🎤 What it meant to bring Women in AI Research to NeurIPS\n🎧 Reflections from the volunteers and collaborators behind the scenes\n🐱 A few very human (and funny) moments from recording this year\n🌱 Why visibility, mentorship, and community still matter in AI research\n\nCHAPTERS:\n00:00 WiAIR - celebrating achievements and inspirations\n02:21 Funny moment behind-the-scenes\n02:53 Volunteers' perspectives on involvement\n03:28 Ali Akram\n04:24 Asal Mohammadjafari Mamaqani\n06:00 Parnian Fazel\n06:49 Anais Hristea\n09:00 Looking ahead: excitement for the future of Women in AI Research\n\nThe Women in AI Research podcast is for:\n• PhD students and early-career researchers navigating academia\n• Mid- and senior-level AI researchers reflecting on impact and leadership\n• Industry practitioners who care about research culture—not just results\n\nWiAIR started as a simple idea in March 2025:\nA space where women in AI could share not just their papers -- but their journeys.\n\nWatching that idea grow has been one of the most meaningful experiences of the year.\n\n✨ If you've ever wondered how communities in AI are built, or why they matter, this episode is for you.\n\n👉 Subscribe, like, or share to support Women in AI Research as we head into 2026.\nYour engagement truly helps this space grow.\n\nThank you for being part of the journey.\nSee you in 2026 💜\n\n#wiair #wiairpodcast #WomenInAI #AIResearch #MachineLearning #NeurIPS #WomenInSTEM #AcademicLife #PhDLife #AICommunity #ResearchCulture #AIResearchers #TechPodcast #AILeadership",
@@ -1635,9 +2189,9 @@
     "topics": []
   },
   {
-    "id": "17",
-    "number": 17,
-    "slug": "17-ai-safety-beyond-benchmarks-dr-swabha-swayamdipta-on-evaluation-personalization",
+    "id": "44",
+    "number": 44,
+    "slug": "44-ai-safety-beyond-benchmarks-dr-swabha-swayamdipta-on-evaluation-personalization",
     "videoId": "rSC7L5WikcE",
     "title": "AI Safety Beyond Benchmarks --  Dr. Swabha Swayamdipta on Evaluation, Personalization, and Control",
     "description": "As language models become more capable, the hardest questions are no longer just about performance, but about safety, interpretation, and control.\n\nIn this episode of Women in AI Research, we speak with Swabha Swayamdipta, Assistant Professor of Computer Science at the University of Southern California and co-Associate Director of the USC Center for AI and Society. Swabha’s research examines how the design and deployment of language models intersect with real-world risks — from how models behave in unexpected ways to how seemingly technical choices can have broader societal consequences.\n\nWe talk about AI safety from multiple angles: what it means when hidden inputs to models can sometimes be inferred from their outputs, why personalization introduces new trade-offs around privacy and user agency, and how assumptions about model behavior can quietly shape downstream harms. Rather than focusing only on accuracy or benchmarks, the conversation asks what kinds of evidence we actually need to trust these systems in practice.\n\nCHAPTERS\n00:00 Swabha's Journey into NLP Research\n04:25 Navigating Career Challenges and Building Networks\n08:58 The Importance of AI Safety and Reliability\n10:49 Addressing Security and Privacy Concerns in Language Models\n13:41 Innovations in Language Model Inversion\n20:33 Balancing Personalization and Privacy in AI\n27:08 Incorporating Psychological Scaffolds in Language Models\n30:19 The Duality of AI: Enhancing Human Decision-Making\n32:17 AI in Social Issues: Addressing Homelessness\n35:18 OATH-Frames: Analyzing Public Sentiment on Homelessness\n46:40 Suicide Prevention: AI's Role in Critical Interventions\n56:12 The Responsibility of AI Researchers: Balancing Capability and Safety\n\nREFERENCES\n13:52 Better Language Model Inversion by Compactly Representing Next-Token Distributions (https://arxiv.org/abs/2506.17090)\n27:18 Improving Language Model Personas via Rationalization with Psychological Scaffolds (https://ui.adsabs.harvard.edu/abs/2025arXiv250417993J/abstract)\n35:21 OATH-Frames: Characterizing Online Attitudes Towards Homelessness with LLM Assistants (https://arxiv.org/abs/2406.14883)\n46:52 Uncovering Intervention Opportunities for Suicide Prevention with Language Model Assistants (https://arxiv.org/abs/2508.18541)\n\n🎧 Subscribe to stay updated on new episodes spotlighting brilliant women shaping the future of AI.\n\nWiAIR website:\n♾️  https://women-in-ai-research.github.io\n\nFollow us at:\n♾️ LinkedIn:  https://www.linkedin.com/company/women-in-ai-research/  \n♾️ Bluesky:   https://bsky.app/profile/wiair.bsky.social\n♾️ X (Twitter):   https://x.com/WiAIR_podcast\n\n#AISafety #LanguageModels #AIResearch #ResponsibleAI #WomenInAI #NLP #MachineLearning #AIAlignment #wiair #wiairpodcast",
@@ -1724,9 +2278,9 @@
     ]
   },
   {
-    "id": "18",
-    "number": 18,
-    "slug": "18-faithfulness-and-hallucinations-in-reasoning-models-with-dr-letitia-parcalabescu",
+    "id": "45",
+    "number": 45,
+    "slug": "45-faithfulness-and-hallucinations-in-reasoning-models-with-dr-letitia-parcalabescu",
     "videoId": "gzQiDCG_j7A",
     "title": "Faithfulness and Hallucinations in Reasoning Models, with Dr. Letitia Parcalabescu",
     "description": "Are reasoning models actually reasoning — or just producing convincing stories?\n\nOur guest in this episode of #WiAIRpodcast is Letitia Parcalabescu, the creator of the @AICoffeeBreak youtube channel. Letitia joins Jekaterina Novikova for a deep dive into the topics of faithfulness, self-consistency, hallucinations, and the reliability illusion in LLMs and multimodal reasoning models.\n\nWe discuss why chain-of-thought explanations may not reflect what the model actually did, why RAG does not automatically fix hallucinations, and how vision–language models often rely far more on text than images. We also explore new approaches for grounding and rejection — and why models struggle to say \"I don't know.\"\n\nInstead of focusing only on benchmark scores, this conversation asks:\nWhat kind of evidence do we need to truly trust reasoning models?\n\nCHAPTERS:\n00:00 Introduction - Letitia Parcalabescu\n01:16 The Journey of Starting a YouTube Channel\n03:53 Overcoming Imposter Syndrome in Academia\n05:24 The Impact of Public Presence on Research\n07:19 Advice for PhD Students on Public Engagement\n10:20 Navigating Risks of Public Exposure\n11:51 Influence of YouTube on Career Opportunities\n12:27 Understanding Reliability in Language Models\n20:18 Distinguishing Faithfulness and Self-Consistency\n24:04 The Impact of Unfaithful Explanations\n26:08 Auditing and Debugging LLMs\n31:51 Challenges in Multi-Modal Models\n36:31 Balancing Text and Image Data\n40:54 Hallucinations and RAG Systems\n47:03 Enhancing Model Interpretability and Safety\n50:43 Information Exchange in Language Models\n55:07 The Pitfalls of Benchmarking Language Models\n58:55 Future Directions for LLM Reliability\n\nREFERENCES:\n18:25 On Measuring Faithfulness or Self-consistency of Natural Language Explanations (https://aclanthology.org/anthology-files/pdf/acl/2024.acl-long.329.pdf)\n36:34 Do Vision & Language Decoders use Images and Text equally? How Self-consistent are their Explanations? (https://arxiv.org/abs/2404.18624)\n42:49 Bounding Hallucinations: Information-Theoretic Guarantees for RAG Systems via Merlin-Arthur Protocols (https://arxiv.org/abs/2512.11614)\n\nAI Coffee Break with Letitia\nhttps://www.youtube.com/c/AICoffeeBreak\nhttps://x.com/AICoffeeBreak\n\n🎧 Subscribe to stay updated on new episodes spotlighting brilliant women shaping the future of AI.\n\nWiAIR website:\n♾️  https://women-in-ai-research.github.io\n\nFollow WiAIR at:\n♾️ LinkedIn:  https://www.linkedin.com/company/women-in-ai-research/  \n♾️ Bluesky:   https://bsky.app/profile/wiair.bsky.social\n♾️ X (Twitter):   https://x.com/WiAIR_podcast\n\n#AI #LLMs #Reasoning #Faithfulness #RAG #AIResearch #Interpretability #AISafety #WomenInAI #wiair",
@@ -1847,9 +2401,9 @@
     ]
   },
   {
-    "id": "19",
-    "number": 19,
-    "slug": "19-does-liking-yellow-make-you-a-school-bus-driver-hidden",
+    "id": "46",
+    "number": 46,
+    "slug": "46-does-liking-yellow-make-you-a-school-bus-driver-hidden",
     "videoId": "Lsq3UzM8wIg",
     "title": "Does Liking Yellow Make You a School Bus Driver? Hidden Failures in LLMs, with Dr. Hila Gonen",
     "description": "In this conversation, Dr. Hila Gonen (Assistant Professor at the University of British Columbia) joins us to explore the deep insights into how large language models (LLMs) leak semantic information, behave across languages, and how researchers can uncover their root causes. Dr. Gonen shares her journey in interpreting AI systems, addressing biases, and controlling model outputs for safer, fairer applications.\n\nIn this episode:\n• The influence of prompt elements, like colour, on model predictions\n• How semantic leakage impacts model outputs unintentionally\n• The role of multilinguality and modality in model safety and behaviour\n• Interventional vs. observational approaches to understanding models\n• Challenges in controlling and aligning AI behavior across languages and domains\n• Future directions in model interpretability, safety, and causal analysis\n\nKey Topics:\n• Color and semantic influence on language model completions\n• The concept of semantic leakage and examples from real prompts\n• Differences between bias, hallucination, and leakage failures\n• Unintended behaviours discovered through experimentation\n• The importance of model interpretability and transparency\n• Roots of behaviour: training data and internal representations\n• Interventional analysis as a causal tool in NLP research\n• Cross-lingual and cross-modal alignment in safety detection\n• Challenges in evaluating safety across languages and modalities\n• Strategies for building robust controls against unseen attack types\n• The future of AI research: combining performance with reliability and safety\n• Ethical considerations: avoiding directions that hinder societal benefit\n\nTimestamps:\n00:00 Introduction to Hila and Her Background\n02:24 The Intersection of Academia and Industry\n05:14 Multilingualism and Its Influence on Research\n07:34 Focusing on Complex Problems in AI\n12:06 Understanding Language Models and Their Behavior\n12:48 The Challenge of Model Transparency\n14:39 Defining Semantic Leakage\n18:25 Evaluating Model Behavior and Bias\n24:29 Interventional Analysis in AI Research\n38:48 Cross-lingual and multi-modality safety evaluations and their importance\n43:14 Controlling LLM generation\n45:10 How low-resource languages and modalities pose safety challenges\n50:49 The persistent safety gaps across languages and modalities\n54:47 Building future-proof control mechanisms against unknown attack vectors\n56:26 The evolving focus of AI safety: performance, factuality, fairness, and reliability\n57:49 Should AI researchers continue working on LLMs or not?\n59:01 Dr. Gonen’s outlook on applying language models in healthcare\n\nResources & Links:\n• Lipstick on a Pig: Debiasing Methods Cover up Systematic Gender Biases in Word Embeddings But do not Remove Them (https://arxiv.org/pdf/1903.03862)\n• Does Liking Yellow Imply Driving a School Bus? Semantic Leakage in Language Models (https://aclanthology.org/2025.naacl-long.35)\n• Rewriting History: A Recipe for Interventional Analyses to Study Data Effects on Model Behavior(https://arxiv.org/abs/2510.14261)\n• OMNIGUARD: An Efficient Approach for AI Safety Moderation Across Modalities and Languages (https://arxiv.org/abs/2505.23856)\n\nConnect with Dr. Hila Gonen:\n• https://www.linkedin.com/in/hila-gonen-076ab7105/\n• https://x.com/hila_gonen\n\nNote: This episode emphasizes practical and theoretical challenges in model interpretability, safety, bias detection, and causality—providing a comprehensive view suitable for researchers, practitioners, and AI enthusiasts interested in responsible AI development.",
@@ -1965,9 +2519,9 @@
     ]
   },
   {
-    "id": "20",
-    "number": 20,
-    "slug": "20-from-hate-speech-to-best-paper-building-safer-ai-systems",
+    "id": "47",
+    "number": 47,
+    "slug": "47-from-hate-speech-to-best-paper-building-safer-ai-systems",
     "videoId": "OZQqBWFUxQs",
     "title": "From Hate Speech to Best Paper: Building Safer AI Systems, with Dr. Saadia Gabriel (Part 1)",
     "description": "What does it mean to build AI systems we can actually trust?\n\nIn this first part of our conversation with Saadia Gabriel (UCLA), we explore the deeply personal and technical journey behind her work on AI safety, misuse, and responsible NLP.\n\nFrom experiencing targeted hate speech firsthand to receiving a best paper nomination, Saadia shares how her lived experience shaped her research — and why language models must be designed with both capability and risk in mind.\n\n🧠 In this episode, we cover:\n• How personal experiences influence AI research directions\n• The intersection of NLP, security, and privacy\n• Why LLMs can be both powerful and dangerous\n• What it means to build trustworthy AI systems\n• Lessons from working across multiple research paradigms\n• How to pursue high-impact research as a PhD or early-career scientist\n\nTimestamps:\n00:00 - Introduction of Saadia Gabriel and episode overview\n00:54 - Influence of dual mentorship on research approach\n03:42 - The purpose and vision of the MARS lab\n06:23 - Women and underrepresented groups' focus on harm and toxicity issues\n11:02 - AI safety vs. AI ethics: interconnected but distinct realms\n14:33 - How the concept of AI safety is evolving with adversarial testing\n15:56 - The origins of multi-turn jailbreaking research\n19:21 - Why multi-turn attacks outperform single-turn methods\n22:28 - Role and impact of optimization in attack depth and breadth\n24:40 - Strategies for mitigating conversational and multi-turn system vulnerabilities\n\nResources & Links:\n• X-Teaming: Multi-Turn Jailbreaks and Defenses with Adaptive Multi-Agents\n (https://arxiv.org/abs/2504.13203)\n\nConnect with Dr. Saadia Gabriel:\n• https://x.com/GabrielSaadia\n• https://bsky.app/profile/skgabrie.bsky.social",
@@ -2044,9 +2598,9 @@
     ]
   },
   {
-    "id": "21",
-    "number": 21,
-    "slug": "21-100-jailbreak-success-the-hard-truth-about-ai-safety-with",
+    "id": "48",
+    "number": 48,
+    "slug": "48-100-jailbreak-success-the-hard-truth-about-ai-safety-with",
     "videoId": "3QXHr743kwk",
     "title": "100% Jailbreak Success? The Hard Truth About AI Safety, with Dr. Saadia Gabriel (Part 2)",
     "description": "What actually happens when AI systems fail in the real world?\n\nIn this final part of our conversation with Saadia Gabriel (UCLA), we unpack one of the most urgent challenges in modern AI: why even the most advanced models remain vulnerable to manipulation - and what that means for safety, fairness, and society.\n\nFrom multi-turn jailbreaking attacks with near 100% success rates to misinformation shaping human beliefs, this conversation goes beyond surface-level concerns and dives into how harms actually emerge in deployed systems.\n\nWe explore:\n• Why current guardrails are not enough\n• How realistic attack scenarios differ from academic benchmarks\n• The connection between model vulnerabilities and societal harm\n• What AI can (and cannot) do about misinformation and persuasion\n• The open research problems that still don’t have solutions\n\nTimestamps:\n00:00 — Introduction of Saadia Gabriel and episode overview\n00:45 — From Toy Attacks to Real-World AI Weaponization\n02:20 — Misinformation in the Age of Generative AI\n03:00 — How AI Can Model Human Beliefs & Manipulation\n06:50 — Why Facts Don’t Work: The Need for Empathetic AI\n09:40 — Can AI Persuade Us Toward Critical Thinking?\n11:30 — Toxicity Detection Is Broken (And Why It Matters)\n14:40 — Hidden Bias: In-Group vs Out-Group Perspectives\n16:10 — Fixing Data: Representation & Community-Centered AI\n20:50 — Are We Measuring AI Wrong? Benchmarks vs Reality\n23:30 — Multilingual AI: The Evaluation Crisis Nobody Talks About\n26:50 — What Translation Misses: Culture, Safety & Blind Spots\n29:10 — The Future: Multilingual Safety & Adversarial Robustness\n\nResources & Links:\n• Generative AI in the Era of 'Alternative Facts' (https://aclanthology.org/2024.emnlp-main.487/)\n• ModelCitizens: Representing Community Voices in Online Safety (https://aclanthology.org/2025.emnlp-main.1571/)\n• Translation as a Scalable Proxy for Multilingual Evaluation (https://arxiv.org/abs/2601.11778)\n\nConnect with Dr. Saadia Gabriel:\n• https://x.com/GabrielSaadia\n• https://bsky.app/profile/skgabrie.bsky.social",
@@ -2134,9 +2688,9 @@
     ]
   },
   {
-    "id": "22",
-    "number": 22,
-    "slug": "22-can-language-alone-create-intelligence-insights-from-neuroscience-and-ai",
+    "id": "49",
+    "number": 49,
+    "slug": "49-can-language-alone-create-intelligence-insights-from-neuroscience-and-ai",
     "videoId": "e36ryy0Dsdo",
     "title": "Can Language Alone Create Intelligence? Insights from Neuroscience and AI, with Dr. Anna Ivanova",
     "description": "Do large language models truly understand language—or are they sophisticated pattern matchers?\n\nIn this conversation, Dr. Anna Ivanova (Asst. Prof. at Georgia Tech) explores one of the important questions in AI: the relationship between language, thought, and intelligence. Drawing from neuroscience, cognitive science, and AI research, Anna explains why language understanding is harder to define than most people realize, why reasoning and language are not the same thing, and what today's LLMs can and cannot tell us about human cognition.\n\nKey Topics:\n• Do LLMs understand language or merely generate convincing text?\n• The difference between formal and functional linguistic competence\n• What LLMs can learn from language alone—and what they cannot\n• Why human cognition and AI cognition may be fundamentally different\n• Theory of mind, reasoning, and common misconceptions about AI capabilities\n• How cognitive scientists evaluate the \"thinking\" abilities of LLMs\n• What neuroscience can teach AI researchers about interpretability\n• Why understanding AI requires studying both behavior and internal representations\n• The future of multimodal models and AI cognition\n\nChapters\n00:00 Introduction. The Interdisciplinary Journey of Anna Ivanova\n08:22 Navigating the Lab: Surprises and Lessons Learned\n12:48 Mentorship in Academia: A Two-Way Street\n17:03 The Challenges of Interdisciplinary Research\n21:34 Understanding Language: The Role of LLMs\n26:27 Dissociating Language and Thought in LLMs\n39:00 Understanding the Gap: Humans vs. LLMs\n41:07 The Role of Data in Learning\n45:27 Beyond Next-Word Prediction: New Training Methods\n50:01 Evaluating Cognitive Abilities of LLMs\n56:05 LLMs as Models of Human Cognition\n01:02:02 Exploring Internal Representations in LLMs\n01:09:49 Interdisciplinary Insights: AI and Human Cognition\n\nResources & Links:\n• What does it mean to understand language? (https://arxiv.org/abs/2511.19757)\n• Dissociating language and thought in large language models (https://static1.squarespace.com/static/64c800a2f333f04f50bf2020/t/66f46f57900cdf4b7060e3ec/1727295320856/Mahowald_Ivanova_et_al_2024_TiCS.pdf)\n• How to evaluate the cognitive abilities of LLMs (https://drive.google.com/file/d/1OPCTpkluqs8xY3Bs6_--18eXU9u06oEN/view)\n• How Do LLMs Use Their Depth? (https://arxiv.org/abs/2510.18871)\n• True Lens (https://github.com/AlignmentResearch/tuned-lens)\n\nConnect with Dr. Anna Ivanova:\n• https://bsky.app/profile/neuranna.bsky.social\n• https://x.com/neuranna\n\n🎧 Subscribe to stay updated on new episodes spotlighting brilliant women shaping the future of AI.\n\nWiAIR website:\n♾️  https://women-in-ai-research.github.io\n\nFollow WiAIR at:\n♾️ LinkedIn:  https://www.linkedin.com/company/women-in-ai-research/  \n♾️ Bluesky:   https://bsky.app/profile/wiair.bsky.social\n♾️ X (Twitter):   https://x.com/WiAIR_podcast",
@@ -2224,9 +2778,9 @@
     ]
   },
   {
-    "id": "23",
-    "number": 23,
-    "slug": "23-is-your-ai-just-flattering-you-sycophancy-ai-policies-and",
+    "id": "50",
+    "number": 50,
+    "slug": "50-is-your-ai-just-flattering-you-sycophancy-ai-policies-and",
     "videoId": "PWPbhfVB0LU",
     "title": "Is Your AI Just Flattering You? Sycophancy, AI Policies, and More, with Dr. Malihe Alikhani",
     "description": "Only 19% of Americans say AI has actually improved their productivity - so why the gap between the hype and reality? \n\nIn this episode of Women in AI Research, Dr. Malihe Alikhani (Northeastern University, Contextual AI Lab) unpacks the hidden failures in how we build and deploy AI: why sycophancy is really a collapse of alignment, why bigger models aren't better aligned, and why \"thin\" alignment breaks down in the real world.\n\nChapters\n00:00 \"It's scary how much these models just want to keep us happy\"\n02:01 Dr. Malihe Alikhani - From advising Congress to the UN to leading her own lab\n05:51 Inside the Contextual AI Lab: meaning is a function of context\n09:35 Interactive inference: teaching models to act under uncertainty\n11:42 What makes a paper stand out: the path to the Best Paper Award\n16:21 Why building better systems is never enough\n22:18 \"Breaking the AI Mirror\": sycophancy as a collapse of alignment\n27:03 Sycophancy as a productivity problem — and cutting it by 60%\n31:00 Bayesian rationality, AI literacy & who's responsible\n34:51 How to actually write your paper's ethics section (from an ACL ethics chair)\n41:52 \"Hype & Harm\": thin vs. thick alignment\n45:03 Why alignment is NOT an emergent property of scale\n47:08 Fairness as adaptive focus & AI policy across borders\n52:28 \"How Are Americans Using AI?\": adoption without benefit\n54:12 The 19% productivity gap vs. the industry hype\n57:27 Who actually benefits: fit vs. access & how workers really feel\n1:04:05 Bridging the technical and policy worlds\n\nResources & Links:\n• Breaking the AI Mirror: Sycophancy, productivity, and the future of collaboration (https://www.brookings.edu/articles/breaking-the-ai-mirror/)\n• Hype and harm: Why we must ask harder questions about AI and its alignment with human values (https://www.brookings.edu/articles/hype-and-harm-why-we-must-ask-harder-questions-about-ai-and-its-alignment-with-human-values/)\n• How are Americans using AI? Evidence from a nationwide survey (https://www.brookings.edu/articles/how-are-americans-using-ai-evidence-from-a-nationwide-survey/)\n\nConnect with Dr. Malihe Alikhani:\n• https://x.com/malihealikhani\n\n🎧 Subscribe to stay updated on new episodes spotlighting brilliant women shaping the future of AI.\n\nWiAIR website:\n♾️  https://women-in-ai-research.github.io\n\nFollow WiAIR at:\n♾️ LinkedIn:  https://www.linkedin.com/company/women-in-ai-research/  \n♾️ Bluesky:   https://bsky.app/profile/wiair.bsky.social\n♾️ X (Twitter):   https://x.com/WiAIR_podcast",
@@ -2334,9 +2888,9 @@
     ]
   },
   {
-    "id": "24",
-    "number": 24,
-    "slug": "24-is-an-image-worth-a-thousand-words-hidden-failures-of",
+    "id": "51",
+    "number": 51,
+    "slug": "51-is-an-image-worth-a-thousand-words-hidden-failures-of",
     "videoId": "jtQq8NspkY4",
     "title": "Is an Image Worth a Thousand Words? Hidden Failures of Multimodal Metrics, with Dr. Elisa Kreiss",
     "description": "An image is not worth a thousand words - it's worth an indefinite number of them. So why do the metrics we use to evaluate AI-generated image descriptions still assume there's one correct answer?\n\nIn this episode of Women in AI Research, I talk with Elisa Kreiss (Assistant Professor of Communication at UCLA, director of the Coalas Lab) about what happens when you actually test the metrics the field relies on, and why CLIPScore, one of the most widely used measures for scoring image descriptions, stops correlating with human judgment the moment you introduce context. We also get into why longer descriptions aren't necessarily more informative, what happens when you just ask a model to \"be concise,\" and whether AI models trip over charts and graphs the same way humans do.\n\nElisa's research sits at the intersection of linguistics, accessibility, and multimodal AI, and this conversation covers the full arc of her work, from the theoretical question of why humans never describe images the same way twice, to the practical question of what that means for building systems that actually work for blind and low-vision users.\n\nIn this episode:\n- Why \"context matters\" is more radical than it sounds for image description evaluation\n- The hidden reason CLIPScore breaks down once context enters the picture\n- Why length is a bad proxy for information density - and what to use instead\n- What happens when you prompt a model to just \"be concise\"\n- Why charts and photos need completely different evaluation approaches\n- Whether AI models make the same mistakes as humans when reading data visualizations\n- What NeurIPS's Top Reviewer Award taught her about writing a genuinely useful peer review\n\nChapters:\n0:00 - \"An image is NOT worth a thousand words\"\n1:22 - Meet Dr. Elisa Kreiss\n2:11 - From Germany to Stanford: the move that shaped her research path\n9:05 - Inside a NeurIPS Top Reviewer Award: what actually makes a review useful\n14:31 - Introducing the vision-language translation problem\n16:27 - The yellow banana problem: why word choice reveals hidden meaning\n22:17 - Context Matters: rethinking what makes an image description \"good\"\n27:10 - Why blind and low-vision users were left out of accessibility research\n34:49 - CLIPScore's blind spot: it can't see context at all\n40:48 - Can CLIPScore be patched to account for context? What she found\n43:14 - When More Words Say Less: why longer descriptions can carry less information\n47:29 - A new way to measure specificity, independent of length\n51:15 - What happens when you just tell a model to \"be concise\"\n54:22 - Charts vs. photos: a fundamentally different translation problem\n1:00:21 - CHART-6: do models and humans fail at reading charts in the same way?\n1:03:08 - Where models and humans actually diverge\n1:05:20 - Why AI models still underperform on data visualizations\n1:08:35 - Do our current metrics even work for charts?\n1:11:05 - Is \"visual understanding\" one problem or several?\n1:15:09 - The single biggest gap in how multimodal models handle the visual world\n\nResources & Links:\n• Context Matters for Image Descriptions for Accessibility: Challenges for Referenceless Evaluation Metrics (https://aclanthology.org/2022.emnlp-main.309)\n• When More Words Say Less: Decoupling Length and Specificity in Image Description Evaluation (https://aclanthology.org/2026.acl-short.34/)\n• CHART-6: Human-Centered Evaluation of Data Visualization Understanding in Vision-Language Models (https://arxiv.org/abs/2505.17202)\n\nElisa Kreiss is an Assistant Professor of Communication at UCLA and director of the Coalas Lab, where her work focuses on how humans and AI systems translate visual information into language - with a particular focus on accessibility and evaluation.\n\nConnect with Dr. Elisa Kreiss:\n• https://bsky.app/profile/elisakreiss.bsky.social\n• https://x.com/ElisaKreiss\n\nWomen in AI Research (WiAIR) features in-depth conversations with researchers working on the hardest problems in AI. \n\n🎧 Subscribe to stay updated on new episodes spotlighting brilliant women shaping the future of AI.\n\nWiAIR website:\n♾️  https://women-in-ai-research.github.io\n\nFollow WiAIR at:\n♾️ LinkedIn:  https://www.linkedin.com/company/women-in-ai-research/  \n♾️ Bluesky:   https://bsky.app/profile/wiair.bsky.social\n♾️ X (Twitter):   https://x.com/WiAIR_podcast\n\n#AIResearch #MultimodalAI #NLProc #WiAIR #WiAIRpodcast",
@@ -2463,9 +3017,9 @@
     ]
   },
   {
-    "id": "25",
-    "number": 25,
-    "slug": "25-what-makes-a-sentence-memorable-inside-language-memory-and-llms",
+    "id": "52",
+    "number": 52,
+    "slug": "52-what-makes-a-sentence-memorable-inside-language-memory-and-llms",
     "videoId": "efnZkH7Y9j0",
     "title": "What Makes a Sentence Memorable? Inside Language, Memory and LLMs, with Dr. Greta Tuckute",
     "description": "Why don't bigger LLMs look more like the human brain? In the brain's language network, today's large models explain only slightly more variance than GPT-2 XL - and the reason says a lot about what those brain regions actually do.\n\nDr. Greta Tuckute (Research Fellow at the Kempner Institute for the Study of Natural and Artificial Intelligence, Harvard) joins Jekaterina Novikova on Women in AI Research to unpack what brain-LLM alignment does and does not tell us. Greta works where neuroscience, cognitive science and AI meet - and when asked to keep only one of those three labels, AI is the first one she drops.\n\nThe conversation covers how brain alignment develops over training, how sparse autoencoders can turn the \"you are just comparing one black box to another\" critique into something testable, and what memory experiments reveal about how meaning is stored - from why \"pineapple\" sticks in memory and \"light\" does not, to which sentence embeddings predict what people remember.\n\nIn this episode:\n- Brain alignment tracks formal linguistic competence, not reasoning - and it emerges after not much more than a developmentally plausible ~100M tokens, not 300B\n- Why better next-word prediction stops meaning \"more brain-like\" once a model has mastered language\n- Sparse autoencoder features plus surprisal: for one frontal brain region, surprisal alone does almost as well as 32,000 SAE features, while some voxels are captured by just six features\n- Brains and LLMs share the main, high-variance features of language - not the idiosyncratic ones\n- Why learning from BPE tokens puts brain-LLM comparisons on \"pretty shaky ground\", and what should come next\n- A distinctive meaning makes words and sentences memorable - and SBERT predicts human sentence memory better than the other embedding models tested\n- From running a photography business at 14 to a PhD at MIT, and why trying the other path first was worth it\n\nCHAPTERS\n00:00 Preview\n01:30 Greta Tuckute. Growing up between languages and countries\n04:53 Neuroscience, AI or cognitive science: why AI is the label she'd drop\n11:10 From a photography business at 14 to a research career\n16:54 The unicorn demo that pulled her into language neuroscience\n19:05 Why AI researchers should care how brains process language\n21:32 From Language to Cognition (EMNLP 2025): alignment across training\n24:40 You don't need 300B tokens to get a brain-like LLM\n25:57 How LLMs outgrow the human language network\n27:39 What \"brain alignment\" actually measures\n31:16 Why better next-word prediction stops meaning more brain-like\n33:39 Bigger models, barely better brain predictions\n36:27 Isn't this just comparing two black boxes?\n38:57 One number vs 32,000 SAE features: the surprisal result\n41:35 Surprisal, and why fMRI can't resolve single words\n44:58 Do brains and LLMs share the big features or the quirks?\n50:23 What makes a representation \"good\" - and the BPE token problem\n54:24 Memory as a window into meaning\n57:14 Pineapple vs light: why some words stick\n59:59 Misremembering her own paper title (which proves the point)\n1:01:09 \"Olive oil works well for tanning\": what makes a sentence memorable\n1:03:33 Which embeddings predict what people remember?\n1:06:29 Can unusual syntax make a sentence memorable?\n1:09:22 Open question: how do individual brains differ?\n1:11:55 From static snapshots to dynamic transformations\n1:12:55 What the answers would change, and where AI still struggles\n1:15:04 Wrap-up\n\nPAPERS DISCUSSED\n• From Language to Cognition: How LLMs Outgrow the Human Language Network - https://aclanthology.org/2025.emnlp-main.1237/\n• Interpreting Brain Responses to Language with Sparse Features from Language Models - https://arxiv.org/abs/2606.06857\n• Driving and suppressing the human language network using large language models - https://www.nature.com/articles/s41562-023-01783-7\n• Intrinsically memorable words have unique associations with their meanings - https://doi.org/10.1037/xge0001742\n• A distinctive meaning makes a sentence memorable - https://doi.org/10.1016/j.jml.2025.104700\n\nMENTIONED IN THIS EPISODE\n• Anna Ivanova on formal vs functional linguistic competence (WiAIR): https://youtu.be/e36ryy0Dsdo\n\nGRETA TUCKUTE\nWebsite: http://www.tuckute.com\nBluesky: https://bsky.app/profile/gretatuckute.bsky.social\nX: https://x.com/GretaTuckute\n\nWomen in AI Research (WiAIR) is a podcast and YouTube channel where Jekaterina Novikova talks with women doing AI research about their work, the questions driving it, and the paths that brought them there.\n\n#LLM #Neuroscience #AIResearch #WiAIR #WiAIRpodcast",
@@ -2623,9 +3177,9 @@
     ]
   },
   {
-    "id": "26",
-    "number": 26,
-    "slug": "26-can-ai-learn-languages-humans-can-t-impossible-languages-and",
+    "id": "53",
+    "number": 53,
+    "slug": "53-can-ai-learn-languages-humans-can-t-impossible-languages-and",
     "videoId": "XLixB8pSdC4",
     "title": "Can AI Learn Languages Humans Can't? Impossible Languages &  Tokenization, with Julie Kallini",
     "description": "Can a language model learn a language no human ever could? Stanford PhD researcher Julie Kallini put Noam Chomsky's claim to the test, and won the ACL 2024 Best Paper Award for it.\n\nIn this episode of Women in AI Research, Julie takes us from \"impossible languages\" to the hidden costs of tokenization, and shows how byte-level models could make LLMs faster, fairer across languages, and smarter about where they spend compute. We also talk about choosing a PhD advisor, leaving a software engineering job at Meta for a PhD, and what doing research at FAIR is really like.\n\nIn this episode:\n→ Why it would be unethical to raise a child on an invented language, but not a language model\n→ Why linguists still can't agree on what makes a language \"impossible\"\n→ Why ChatGPT couldn't count the R's in \"strawberry\", and what tokenization has to do with it\n→ How tokenization can make the same request cost more in some languages than others\n→ MrT5: teaching a byte-level model to decide which bytes it can safely drop\n→ Fast BLT: speeding up byte-level generation with diffusion and self-speculation\n→ Diffusion vs. autoregressive generation: practical advice for practitioners\n→ What's next: adaptive compression, or why spend dozens of tokens on the MIT license?\n\n📄 Papers discussed\n• Mission: Impossible Language Models (ACL 2024, Best Paper): https://arxiv.org/abs/2401.06416\n• MrT5: Dynamic Token Merging for Efficient Byte-level Language Models (ICLR 2025): https://arxiv.org/abs/2410.20771\n• Fast Byte Latent Transformer: https://arxiv.org/abs/2605.08044\n• Byte Latent Transformer: Patches Scale Better Than Tokens (Meta FAIR): https://arxiv.org/abs/2412.09871\n• Information Locality as an Inductive Bias for Neural Language Models (Someya et al., ACL 2025): https://arxiv.org/abs/2506.05136\n\n👩‍🔬 About Julie Kallini\nJulie is a fourth-year Computer Science PhD student at Stanford, advised by Chris Potts and Dan Jurafsky. Her research spans computational linguistics, tokenization, efficient language model architectures, and byte-level modeling.\n\n⏱️ Chapters\n00:00 Finding the right PhD advisor\n05:41 Painting as a creative outlet\n07:40 From Meta software engineer to Stanford PhD\n13:32 Can language models teach us how humans learn language?\n18:57 Mission: Impossible Language Models (ACL 2024 Best Paper)\n24:16 What an \"impossible language\" looks like\n27:44 Why linguists can't define \"impossible\"\n30:25 Could you build impossible languages from scratch?\n33:30 From linguistics to tokenization\n36:40 The hidden costs of subword tokenization\n41:29 MrT5: dynamic token merging for byte-level models\n46:26 How MrT5 learns what to delete\n50:10 How close are byte-level models to everyday use?\n52:37 Fast Byte Latent Transformer: diffusion & self-speculation\n58:41 Research scientist at FAIR vs. academia\n1:02:12 Diffusion vs. autoregressive: advice for practitioners\n1:05:13 What people overlook about tokenization\n1:08:48 What's next: adaptive compression\n\n🎙️ About WiAIR\nWomen in AI Research (WiAIR) features in-depth conversations with women shaping AI research: their work, their ideas, and the paths that led them there.\n🔔 Subscribe for new episodes\n\n#AIResearch #Tokenization #LLM",
@@ -2742,9 +3296,9 @@
     ]
   },
   {
-    "id": "27",
-    "number": 27,
-    "slug": "27-can-you-cut-harmful-behavior-out-of-an-llm-dr",
+    "id": "54",
+    "number": 54,
+    "slug": "54-can-you-cut-harmful-behavior-out-of-an-llm-dr",
     "videoId": "N--9cQIdiq0",
     "title": "Can You Cut Harmful Behavior Out of an LLM? | Dr. Hadas Orgad, WiAIR Conversation",
     "description": "Can you find the tiny set of weights that lets an LLM give harmful answers, and switch them off without breaking the model? Dr. Hadas Orgad (Research Fellow, Kempner Institute, Harvard University) explains what interpretability reveals about jailbreaks, sycophancy and hallucinations.\n\nThe reasoning behind the research, from the researchers who did it. New explainers every week.\n\n🎙 WiAIR Episode 10 from Season 2 with Hadas Orgad (Kempner Institute, Harvard University)\n\nHadas explains how pruning about 0.0005% of a model's weights impairs its ability to produce harmful responses across harm types, from hate speech to malware, while the model can still recognize and explain why a request is harmful. She shows why reducing sycophancy also makes models worse at updating on credible sources, and why switching off a few creativity-linked components made Llama answer factual questions correctly. We also talk about actionable interpretability, LLMs editing other models' weights, why multi-turn conversations are harder to interpret, and her move from Israel to Harvard.\n\n⏱ Chapters\n0:00 Intro\n2:35 Art, creativity and research\n4:42 Moving from Israel to Harvard\n7:52 From gender bias to interpretability\n10:29 What happens inside a model during a jailbreak\n14:08 Finding the weights behind harmful responses (B-TAP)\n18:18 What a pruned model says when you jailbreak it\n20:18 One mechanism shared across harm types\n23:03 Producing harm vs recognizing it\n26:14 Publishing AI safety research responsibly\n29:35 Is sycophancy really about pleasing the user?\n34:27 Claude Opus 5 vs Sonnet 5: user pressure vs credible sources\n37:16 How models weigh tool results vs user claims\n38:55 Sycophancy and in-context updating share weights\n41:30 Do creativity and hallucination share a mechanism?\n44:32 The volcano example: hidden factual knowledge\n46:15 Data, training or weights: what shapes behaviour most?\n48:37 Why some behaviours can be separated and others can't\n51:31 Creativity and grounding in research\n53:29 LLMs that edit other LLMs' weights\n58:18 Will AI replace scientists?\n1:00:43 Actionable interpretability\n1:05:03 Interpreting multi-turn conversations\n\n📄 Papers discussed\n- Large Language Models Generate Harmful Responses Using a Distinct Mechanism, Shared Across Harm Types: https://arxiv.org/abs/2604.09544\n- Is Sycophancy a Form of In-Context Updating?: https://arxiv.org/abs/2610.28325\n- Creativity and Hallucinations Share Mechanisms in LLMs: https://arxiv.org/abs/2611.35273\n- LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations: https://arxiv.org/abs/2410.02707\n- Interpretability Can Be Actionable: https://arxiv.org/abs/2605.11161\n- Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications: https://arxiv.org/abs/2402.05162\n\n📝 Transcript & researcher page: https://women-in-ai-research.github.io/episodes/27-can-you-cut-harmful-behavior-out-of-an-llm-dr/\n🔔 Subscribe: https://www.youtube.com/@WomeninAIResearch?sub_confirmation=1\nWiAIR (Women in AI Research): AI research through women's eyes. Made by researchers, for researchers.\n\n#LLMInterpretability #AISafety #WiAIR",

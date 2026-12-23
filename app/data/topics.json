@@ -7,6 +7,7 @@
       "jtQq8NspkY4",
       "rSC7L5WikcE",
       "PQx4IvJR8Bg",
+      "URhovF3RxxI",
       "IalFROkCH0c",
       "QPp0cJNBbL8",
       "CuTWIW1JcsA"
@@ -19,8 +20,7 @@
       "VuJ_Mr4jtLE",
       "9tis1ecLX5A",
       "LSS1vHzanLU",
-      "HqJOEOiuv08",
-      "URhovF3RxxI"
+      "HqJOEOiuv08"
     ],
     "related": [
       "multimodal-embodied-ai",
@@ -34,6 +34,7 @@
     "intro": "AI systems learn from data that carries our biases, hierarchies and cultural assumptions. These conversations cover how researchers find, measure and reduce bias, and how to build models that work fairly for people across cultures.",
     "videoIds": [
       "OZQqBWFUxQs",
+      "Qqpv8lFg4cY",
       "P-R0mU8_0U0",
       "RKIvrESep-g",
       "osHrYXwCvpQ",
@@ -44,8 +45,7 @@
       "Xl0TtKjK2-Y",
       "H7zvLiw10Oc",
       "bydex6cwgEs",
-      "xcec0EpJQJ4",
-      "Qqpv8lFg4cY"
+      "xcec0EpJQJ4"
     ],
     "related": [
       "ai-safety-alignment",
@@ -62,7 +62,8 @@
       "3QXHr743kwk",
       "OZQqBWFUxQs",
       "Lsq3UzM8wIg",
-      "rSC7L5WikcE"
+      "rSC7L5WikcE",
+      "JtlAMnZQVmU"
     ],
     "eventVideoIds": [
       "mAtYbVZnR_U",
@@ -72,8 +73,7 @@
       "H7zvLiw10Oc",
       "rwso1FaTxDc",
       "q42bUeh1KyA",
-      "xcec0EpJQJ4",
-      "JtlAMnZQVmU"
+      "xcec0EpJQJ4"
     ],
     "related": [
       "bias-fairness-culture",
@@ -87,16 +87,16 @@
     "intro": "Can language models reason, or do they match patterns they have seen before? These conversations examine the limits of transformers, how models generalize to new tasks and languages, and how to tell real reasoning from a convincing story.",
     "videoIds": [
       "gzQiDCG_j7A",
+      "oRc__glKUYg",
+      "qD0_aHQvdR8",
+      "g4Mc3NSCny0",
       "IalFROkCH0c",
       "CuTWIW1JcsA",
       "SL8reoM8pGE"
     ],
     "eventVideoIds": [
       "rwso1FaTxDc",
-      "-cPYHmxwN14",
-      "oRc__glKUYg",
-      "qD0_aHQvdR8",
-      "g4Mc3NSCny0"
+      "-cPYHmxwN14"
     ],
     "related": [
       "hallucinations-trustworthiness",
@@ -154,6 +154,7 @@
     "videoIds": [
       "XLixB8pSdC4",
       "Lsq3UzM8wIg",
+      "K3BUpKag_nA",
       "L9Sp-zauXwo",
       "pq4km-unw_M"
     ],
@@ -162,8 +163,7 @@
       "6IStjTTLZDo",
       "KNSK8BWWuPI",
       "9tis1ecLX5A",
-      "8wWj1z2dBI8",
-      "K3BUpKag_nA"
+      "8wWj1z2dBI8"
     ],
     "related": [
       "evaluation-benchmarks",
@@ -179,11 +179,11 @@
       "XLixB8pSdC4",
       "efnZkH7Y9j0",
       "e36ryy0Dsdo",
-      "PQx4IvJR8Bg"
+      "PQx4IvJR8Bg",
+      "ADncPso9cbU"
     ],
     "eventVideoIds": [
-      "pJyndUbGl8o",
-      "ADncPso9cbU"
+      "pJyndUbGl8o"
     ],
     "related": [
       "evaluation-benchmarks",
@@ -217,13 +217,13 @@
     "name": "Open Science & Data",
     "intro": "Who gets to build and study AI, and with what data? These conversations cover open-source language models, data transparency and attribution, and decentralized, collaborative approaches to training.",
     "videoIds": [
+      "DogbPRjWX1k",
       "DPhqm1EHxtU",
       "QPp0cJNBbL8",
       "pq4km-unw_M"
     ],
     "eventVideoIds": [
-      "pJyndUbGl8o",
-      "DogbPRjWX1k"
+      "pJyndUbGl8o"
     ],
     "related": [
       "evaluation-benchmarks",
@@ -252,11 +252,12 @@
     "slug": "ai-agents-tool-use",
     "name": "AI Agents & Tool Use",
     "intro": "Language models are increasingly asked to act, not just answer. These conversations cover how agents call tools and understand what the tools return, how to make agent workflows faster, and why multi-agent systems fail.",
-    "videoIds": [],
+    "videoIds": [
+      "n9mM3GPaDXQ"
+    ],
     "eventVideoIds": [
       "KJvXr3O4wpQ",
-      "1YgxjHjnsPk",
-      "n9mM3GPaDXQ"
+      "1YgxjHjnsPk"
     ],
     "related": []
   },

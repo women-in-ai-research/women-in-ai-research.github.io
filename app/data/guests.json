@@ -7,7 +7,7 @@
     "imageUrl": "/images/guests/hadas-orgad.jpg",
     "episodes": [
       {
-        "number": 27,
+        "number": 54,
         "title": "Can You Cut Harmful Behavior Out of an LLM? | Dr. Hadas Orgad, WiAIR Conversation",
         "youtubeUrl": "https://www.youtube.com/watch?v=N--9cQIdiq0"
       }
@@ -21,7 +21,7 @@
     "imageUrl": "/images/guests/julie-kallini.jpeg",
     "episodes": [
       {
-        "number": 26,
+        "number": 53,
         "title": "Can AI Learn Languages Humans Can't? Impossible Languages &  Tokenization, with Julie Kallini",
         "youtubeUrl": "https://www.youtube.com/watch?v=XLixB8pSdC4"
       }
@@ -35,7 +35,7 @@
     "imageUrl": "/images/guests/greta-tuckute.jpg",
     "episodes": [
       {
-        "number": 25,
+        "number": 52,
         "title": "What Makes a Sentence Memorable? Inside Language, Memory and LLMs, with Dr. Greta Tuckute",
         "youtubeUrl": "https://www.youtube.com/watch?v=efnZkH7Y9j0"
       }
@@ -49,7 +49,7 @@
     "imageUrl": "/images/guests/elisa-kreiss.png",
     "episodes": [
       {
-        "number": 24,
+        "number": 51,
         "title": "Is an Image Worth a Thousand Words? Hidden Failures of Multimodal Metrics, with Dr. Elisa Kreiss",
         "youtubeUrl": "https://www.youtube.com/watch?v=jtQq8NspkY4"
       }
@@ -63,7 +63,7 @@
     "imageUrl": "/images/guests/malihe-alikhani.jpg",
     "episodes": [
       {
-        "number": 23,
+        "number": 50,
         "title": "Is Your AI Just Flattering You? Sycophancy, AI Policies, and More, with Dr. Malihe Alikhani",
         "youtubeUrl": "https://www.youtube.com/watch?v=PWPbhfVB0LU"
       }
@@ -77,7 +77,7 @@
     "imageUrl": "/images/guests/anna-ivanova.jpg",
     "episodes": [
       {
-        "number": 22,
+        "number": 49,
         "title": "Can Language Alone Create Intelligence? Insights from Neuroscience and AI, with Dr. Anna Ivanova",
         "youtubeUrl": "https://www.youtube.com/watch?v=e36ryy0Dsdo"
       }
@@ -91,12 +91,12 @@
     "imageUrl": "/images/guests/saadia-gabriel.png",
     "episodes": [
       {
-        "number": 20,
+        "number": 47,
         "title": "From Hate Speech to Best Paper: Building Safer AI Systems, with Dr. Saadia Gabriel (Part 1)",
         "youtubeUrl": "https://www.youtube.com/watch?v=OZQqBWFUxQs"
       },
       {
-        "number": 21,
+        "number": 48,
         "title": "100% Jailbreak Success? The Hard Truth About AI Safety, with Dr. Saadia Gabriel (Part 2)",
         "youtubeUrl": "https://www.youtube.com/watch?v=3QXHr743kwk"
       }
@@ -110,7 +110,7 @@
     "imageUrl": "/images/guests/hila-gonen.jpg",
     "episodes": [
       {
-        "number": 19,
+        "number": 46,
         "title": "Does Liking Yellow Make You a School Bus Driver? Hidden Failures in LLMs, with Dr. Hila Gonen",
         "youtubeUrl": "https://www.youtube.com/watch?v=Lsq3UzM8wIg"
       }
@@ -124,7 +124,7 @@
     "imageUrl": "/images/guests/letitia-parcalabescu.jpeg",
     "episodes": [
       {
-        "number": 18,
+        "number": 45,
         "title": "Faithfulness and Hallucinations in Reasoning Models, with Dr. Letitia Parcalabescu",
         "youtubeUrl": "https://www.youtube.com/watch?v=gzQiDCG_j7A"
       }
@@ -138,7 +138,7 @@
     "imageUrl": "/images/guests/swabha-swayamdipta.jpeg",
     "episodes": [
       {
-        "number": 17,
+        "number": 44,
         "title": "AI Safety Beyond Benchmarks --  Dr. Swabha Swayamdipta on Evaluation, Personalization, and Control",
         "youtubeUrl": "https://www.youtube.com/watch?v=rSC7L5WikcE"
       }
@@ -152,9 +152,23 @@
     "imageUrl": "/images/guests/maria-ryskina.jpg",
     "episodes": [
       {
-        "number": 15,
+        "number": 42,
         "title": "Do LLMs Understand Meaning? Neuroscience, Evaluation, and the Future of AI, with Dr. Maria Ryskina",
         "youtubeUrl": "https://www.youtube.com/watch?v=PQx4IvJR8Bg"
+      }
+    ]
+  },
+  {
+    "id": "leilani-gilpin",
+    "name": "Leilani Gilpin",
+    "title": "",
+    "bio": "",
+    "imageUrl": "https://i.ytimg.com/vi/faCNafQlX94/maxresdefault.jpg",
+    "episodes": [
+      {
+        "number": 27,
+        "title": "NeurIPS 2025 in San Diego, with Leilani Gilpin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=faCNafQlX94"
       }
     ]
   },
@@ -166,9 +180,23 @@
     "imageUrl": "/images/guests/maria-antoniak.jpeg",
     "episodes": [
       {
-        "number": 14,
+        "number": 24,
         "title": "How Does AI Reflect Society, with Dr. Maria Antoniak",
         "youtubeUrl": "https://www.youtube.com/watch?v=P-R0mU8_0U0"
+      }
+    ]
+  },
+  {
+    "id": "yejin-choi",
+    "name": "Yejin Choi",
+    "title": "",
+    "bio": "",
+    "imageUrl": "https://i.ytimg.com/vi/DNEHiIzsLmw/maxresdefault.jpg",
+    "episodes": [
+      {
+        "number": 21,
+        "title": "Day 3 at NeurIPS 2025 - afterparty with Yejin Choi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DNEHiIzsLmw"
       }
     ]
   },
